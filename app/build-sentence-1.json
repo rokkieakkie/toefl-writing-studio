@@ -1,0 +1,243 @@
+[
+  {
+    "id": 1,
+    "prompt": "How did the orientation session help you?",
+    "prefix": "It",
+    "suffix": ".",
+    "chunks": [
+      "the library catalog",
+      "me",
+      "use",
+      "showed",
+      "to",
+      "how"
+    ],
+    "correctOrder": [
+      "showed",
+      "me",
+      "how",
+      "to",
+      "use",
+      "the library catalog"
+    ],
+    "answer": "It showed me how to use the library catalog.",
+    "grammar": "Statement + how to-infinitive",
+    "explanation": "showed + 사람 + how to + 동사원형의 순서입니다. how to use는 ‘사용하는 방법’을 뜻합니다."
+  },
+  {
+    "id": 2,
+    "prompt": "I'm organizing a space for our group meeting.",
+    "prefix": "Does",
+    "suffix": "Friday?",
+    "chunks": [
+      "a room",
+      "before",
+      "need",
+      "your team",
+      "reserve",
+      "to"
+    ],
+    "correctOrder": [
+      "your team",
+      "need",
+      "to",
+      "reserve",
+      "a room",
+      "before"
+    ],
+    "answer": "Does your team need to reserve a room before Friday?",
+    "grammar": "Yes/no question + do-support",
+    "explanation": "Does 다음에는 주어 your team과 동사원형 need가 옵니다. need to reserve로 ‘예약할 필요가 있다’를 표현합니다."
+  },
+  {
+    "id": 3,
+    "prompt": "The tutoring center has changed its opening hours.",
+    "prefix": "What",
+    "suffix": "on weekday mornings?",
+    "chunks": [
+      "the",
+      "opens",
+      "time",
+      "tutoring center",
+      "open",
+      "does"
+    ],
+    "correctOrder": [
+      "time",
+      "does",
+      "the",
+      "tutoring center",
+      "open"
+    ],
+    "answer": "What time does the tutoring center open on weekday mornings?",
+    "grammar": "Wh-question + auxiliary inversion",
+    "explanation": "What time + does + 주어 + 동사원형의 어순입니다. does가 있으므로 opens가 아니라 open을 씁니다."
+  },
+  {
+    "id": 4,
+    "prompt": "What do we need to do before the workshop?",
+    "prefix": "The instructor asked us",
+    "suffix": "before the workshop.",
+    "chunks": [
+      "draft",
+      "to",
+      "complete",
+      "a",
+      "submit"
+    ],
+    "correctOrder": [
+      "to",
+      "submit",
+      "a",
+      "complete",
+      "draft"
+    ],
+    "answer": "The instructor asked us to submit a complete draft before the workshop.",
+    "grammar": "Verb + object + to-infinitive",
+    "explanation": "ask + 목적어 + to부정사 구조입니다. us는 요청을 받는 사람이고, to submit a complete draft는 요청받은 행동입니다."
+  },
+  {
+    "id": 5,
+    "prompt": "We need to check when the study room is free.",
+    "prefix": "Could you",
+    "suffix": "?",
+    "chunks": [
+      "is",
+      "tell me",
+      "does",
+      "available",
+      "the room",
+      "when"
+    ],
+    "correctOrder": [
+      "tell me",
+      "when",
+      "the room",
+      "is",
+      "available"
+    ],
+    "answer": "Could you tell me when the room is available?",
+    "grammar": "Embedded question: statement word order",
+    "explanation": "tell me 뒤의 간접의문문은 when + 주어 + 동사 어순입니다. when is the room이 아니라 when the room is를 씁니다. does는 쓰지 않습니다."
+  },
+  {
+    "id": 6,
+    "prompt": "Which student is our new team leader?",
+    "prefix": "Our new leader is the student",
+    "suffix": ".",
+    "chunks": [
+      "highest",
+      "whose research project",
+      "the",
+      "score",
+      "received"
+    ],
+    "correctOrder": [
+      "whose research project",
+      "received",
+      "the",
+      "highest",
+      "score"
+    ],
+    "answer": "Our new leader is the student whose research project received the highest score.",
+    "grammar": "Possessive relative clause",
+    "explanation": "whose research project는 ‘그 학생의 연구 프로젝트’라는 뜻입니다. 관계절 whose research project received the highest score가 the student를 설명합니다."
+  },
+  {
+    "id": 7,
+    "prompt": "Can we use the main entrance today?",
+    "prefix": "No, it",
+    "suffix": ".",
+    "chunks": [
+      "the maintenance",
+      "repaired",
+      "being",
+      "team",
+      "is",
+      "by"
+    ],
+    "correctOrder": [
+      "is",
+      "being",
+      "repaired",
+      "by",
+      "the maintenance",
+      "team"
+    ],
+    "answer": "No, it is being repaired by the maintenance team.",
+    "grammar": "Present progressive passive",
+    "explanation": "현재 진행 중인 수동 동작은 is being + 과거분사로 나타냅니다. by 뒤에는 수리 작업을 하는 주체가 옵니다."
+  },
+  {
+    "id": 8,
+    "prompt": "Why did you email the conference organizer?",
+    "prefix": "I asked",
+    "suffix": "without registering.",
+    "chunks": [
+      "allowed",
+      "students",
+      "was",
+      "whether",
+      "to attend",
+      "be",
+      "would"
+    ],
+    "correctOrder": [
+      "whether",
+      "students",
+      "would",
+      "be",
+      "allowed",
+      "to attend"
+    ],
+    "answer": "I asked whether students would be allowed to attend without registering.",
+    "grammar": "Embedded whether-clause + modal passive",
+    "explanation": "whether 뒤에는 students would ...의 평서문 어순이 옵니다. 조동사 would 뒤에는 동사원형 be가 필요하므로 was는 쓰지 않습니다."
+  },
+  {
+    "id": 9,
+    "prompt": "Why can't we use the smaller room for the meeting?",
+    "prefix": "The smaller room is not",
+    "suffix": ".",
+    "chunks": [
+      "hold",
+      "enough",
+      "the entire group",
+      "large",
+      "to"
+    ],
+    "correctOrder": [
+      "large",
+      "enough",
+      "to",
+      "hold",
+      "the entire group"
+    ],
+    "answer": "The smaller room is not large enough to hold the entire group.",
+    "grammar": "Adjective + enough + to-infinitive",
+    "explanation": "형용사 large 뒤에 enough를 놓고, 이어지는 to hold가 충분한 크기의 기준을 설명합니다. enough large로 쓰지 않습니다."
+  },
+  {
+    "id": 10,
+    "prompt": "Is the research project open to all students?",
+    "prefix": "You can join the project only if",
+    "suffix": ".",
+    "chunks": [
+      "required",
+      "have completed",
+      "the",
+      "you",
+      "training"
+    ],
+    "correctOrder": [
+      "you",
+      "have completed",
+      "the",
+      "required",
+      "training"
+    ],
+    "answer": "You can join the project only if you have completed the required training.",
+    "grammar": "Condition + present perfect",
+    "explanation": "only if는 ‘~한 경우에만’이라는 조건을 나타냅니다. 조건절은 you have completed의 순서이며, have + 과거분사로 필요한 교육의 이수 여부를 표현합니다."
+  }
+]

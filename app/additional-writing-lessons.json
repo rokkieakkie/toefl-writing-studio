@@ -1,0 +1,155 @@
+[
+  {
+    "lesson": 30,
+    "title": "Reviving Extinct Species",
+    "professorName": "Professor",
+    "professor": "Next, we’ll be discussing the possibility of reviving extinct species. As new developments in genetic engineering are made, it seems more likely that at some point in the future, species that have been extinct for a long time might be revived and reintroduced into nature. \nWhat do you think? Should scientists bring back extinct species? Why or why not?",
+    "posts": [
+      {
+        "name": "Juan",
+        "text": "I believe that scientists should be encouraged to bring back species, even if they have been extinct for a long time. keep in mind that humans are the main reason why certain species of plants and animals no longer exist, so we almost have a responsibility to revive them if possible. Doing so could create richer and more vibrant ecosystems all over the planet."
+      },
+      {
+        "name": "Alice",
+        "text": "Personally, I’m concerned about the possible side effects of this possibility, so I don’t support it. We don’t know what will happen if a particular species is reintroduced, even in its original habitat. In fact, it could actually cause harm to the populations of other species. Therefore, I think the potential risks could outweigh the benefits."
+      }
+    ],
+    "instructions": "Read the professor’s question and the two classmates’ responses. Write a response that contributes to the academic discussion. In the test, you will have 10 minutes. An effective response will contain at least 100 words.",
+    "models": [
+      {
+        "label": "OPPOSE REVIVING EXTINCT SPECIES",
+        "text": "While Juan has raided some interesting points, I share Alice’s opinion that reviving extinct species is a terrible idea. As she indicated, it could lead to unintended consequences. For example, if we reintroduce a particular a predator that has long been extinct, it could prey on other animals and cause irreparable harm to the overall food chain. Even herbivores could have a major impact on a habitat, as they might reproduce quickly and consume large amounts of plants that other animals depend on for their survival. Moreover, reintroduced species might even cause the spread of diseases in certain areas. Unfortunately, I think we just have to accept that some species have died off and realize that it is important to focus on protecting species that do exist rather than trying to bring back ones that do not."
+      }
+    ],
+    "clues": [
+      {
+        "name": "Juan",
+        "items": [
+          "Restore biodiversity and ecological roles",
+          "Address damage caused by human activity",
+          "Develop useful conservation techniques"
+        ]
+      },
+      {
+        "name": "Alice",
+        "items": [
+          "Disrupt existing food chains",
+          "Compete with living species for food and habitat",
+          "Introduce diseases into ecosystems",
+          "Prioritize protecting species that still exist"
+        ]
+      }
+    ],
+    "expressions": [
+      "restore ecosystems",
+      "unintended consequences",
+      "disrupt the food chain",
+      "protect endangered species"
+    ],
+    "sourceDocumentUrl": ""
+  },
+  {
+    "lesson": 31,
+    "title": "Social Media",
+    "professorName": "Dr. Jackson",
+    "professor": "Today, we’re going to discuss the impact of social media on society. On one hand, social media platforms like Facebook, Twitter, and Instagram have connected people from all over the world. However, there are concerns about the negative effects of social media, such as the spread of misinformation, the rise of cyberbullying, and addiction to social media use. What do you think? Does social media cause more harm than good?",
+    "posts": [
+      {
+        "name": "Sarah",
+        "text": "I think that social media has caused more harm than good. While it’s true that social media platforms have connected people in unprecedented ways, they have also caused real harm to individuals and societies. Additionally, when people send too much time on social media flatform, they could suffer from mental health problems such as anxiety and depression. This is probably because they allow people to anonymously bully and harass other users."
+      },
+      {
+        "name": "Mark",
+        "text": "I think that social media has mostly improved society. For instance, it has given a voice to people that previously were ignored. Moreover, it has provided platforms for political activism that has led to positive change. And, of course, social media has made it easy for everyone to stay connected to family and friends who are far away. In the past we had to make expensive phone calls to contact our loved ones, now we can talk to them and send them pictures for free on social network."
+      }
+    ],
+    "instructions": "Read the professor’s question and the two classmates’ responses. Write a response that contributes to the academic discussion. In the test, you will have 10 minutes. An effective response will contain at least 100 words.",
+    "models": [
+      {
+        "label": "SOCIAL MEDIA IS BENEFICIAL",
+        "text": "While I totally understand what both of you mean, I mostly agree with Mark’s idea that social media is beneficial. I really like how social media sites help people to hear the opinions from a diverse range of people. Traditional media outlets are controlled by the rich and powerful nowadays, so they don’t often include their voices of common people. On the other hand, everyone can use social media as a platform to share their ideas. For instance, last week I read a Facebook post about an effort to unionize a coffee shop in Washington. That’s not the sort of thing we can hear about on CNN in the New York Times."
+      },
+      {
+        "label": "SOCIAL MEDIA IS BENEFICIAL",
+        "text": "In my opinion, social media is incredibly beneficial. I strongly agree with Mark’s idea that social media gives a voice to people that society used to ignore. I’d add that it is almost impossible for most people to get their messages on television or in print media because those are controlled by companies and wealthy individuals. Sarah raised the relevant point that social media causes mental health problems in some young people, but she didn’t mention that social media can also help us to cope with and recover from such problems. For example, there are a lot of support groups on communities like Facebook where people can talk about their struggles and get advice from people going through similar experiences. Many people have mentioned that such groups are critically important to their lives."
+      }
+    ],
+    "clues": [
+      {
+        "name": "Sarah",
+        "items": [
+          "Help underrepresented people share their views",
+          "Keep distant friends and relatives connected",
+          "Provide communities for advice and support"
+        ]
+      },
+      {
+        "name": "Mark",
+        "items": [
+          "Spread false information quickly",
+          "Increase exposure to harassment",
+          "Displace offline activities and relationships"
+        ]
+      }
+    ],
+    "expressions": [
+      "give people a voice",
+      "spread misinformation",
+      "maintain long-distance relationships",
+      "online support groups"
+    ],
+    "sourceDocumentUrl": ""
+  },
+  {
+    "lesson": 32,
+    "title": "Targeted Advertising",
+    "professorName": "Dr. Simon",
+    "professor": "Today, we’re discussing the ethics of targeted advertising. Some people argue that online advertising, which uses personal information to target specific people, is an invasion of privacy. Others argue that it’s simply an acceptable way to reach consumers with products and services they’re interested in. what’s your take? Do you think targeted advertising is ethical, or is it an invasion of privacy?",
+    "posts": [
+      {
+        "name": "Jessica",
+        "text": "I think targeted advertising is an invasion of privacy. Advertisers shouldn’t be able to track and use our personal information to sell us products. It’s not fair to consumers, and it’s a violation of our rights. Instead, advertises should focus on creating high-quality ads that appeal to a broad audience. By doing that, they can both increase their sales and show respect for their customers."
+      },
+      {
+        "name": "Mike",
+        "text": "I disagree with Jessica. I think targeted advertising is ethical. It’s a more efficient way to reach consumers with products and services that are relevant to their interests. With the money they save by using more effective marketing techniques, companies can afford to offer lower prices to their customers. Plus, we can always opt-out of targeted advertising by adjusting our privacy settings. As long we get a choice, I think targeted advertising can be beneficial."
+      }
+    ],
+    "instructions": "Read the professor’s question and the two classmates’ responses. Write a response that contributes to the academic discussion. In the test, you will have 10 minutes. An effective response will contain at least 100 words.",
+    "models": [
+      {
+        "label": "TARGETED ADVERTISING IS ACCEPTABLE",
+        "text": "In my opinion, targeted advertising isn’t an ethical problem and I don’t have problem with it. I really like Mike’s idea that we can opt-out targeted advertising if we worried about it. I’d add that it is extremely easy to do this nowadays, as internet browsers are very suer friendly. Even people who are inexperienced with technology can find the right settings and adjust them. Jessica raised the relevant point that companies should create advertisement that appeal to a broad audience, but she didn’t mention how difficult it is to make advertisements like that. Society is more diverse than ever before, so it is almost impossible to create messages that everyone finds attractive. Small companies without large advertising and research budgets might go out of business if they are prevented from using cheap and effective targeted advertising."
+      },
+      {
+        "label": "TARGETED ADVERTISING INVADES PRIVACY",
+        "text": "I agree with Jessica’s idea that it is an invasion of privacy. The mechanism of targeted advertising is that individuals’ track history is gathered and stored for effective means of ads. However, everyone’s preference and concerns are monitored through targeted advertising; such data can be used as propaganda by certain groups and governments. Especially in democratic system, it is guaranteed that individuals’ information should be respected and protected. Such technologies are definitely a violation of our right. Plus, Mike mentions that targeted advertising offers lower prices. However, lower prices and frequent ads promote to purchase unnecessary items and such behaviors drive to materialism. Consequently, I think the government ought to come in and regulate this part of the advertising industry."
+      }
+    ],
+    "clues": [
+      {
+        "name": "Jessica",
+        "items": [
+          "Use relevant advertising to reduce marketing costs",
+          "Help small businesses reach customers",
+          "Let users control their advertising preferences"
+        ]
+      },
+      {
+        "name": "Mike",
+        "items": [
+          "Collect sensitive information without meaningful consent",
+          "Enable monitoring and manipulation",
+          "Encourage unnecessary purchases"
+        ]
+      }
+    ],
+    "expressions": [
+      "protect personal information",
+      "track browsing activity",
+      "opt out of targeted advertising",
+      "reach relevant consumers"
+    ],
+    "sourceDocumentUrl": ""
+  }
+]
