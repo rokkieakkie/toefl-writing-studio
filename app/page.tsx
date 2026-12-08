@@ -4602,7 +4602,7 @@ export default function Home() {
       <header className="site-header">
         <a className="brand" href="#top" aria-label={`${config.title} home`}><span className="brand-mark">{config.mark}</span><span>{config.title}</span></a>
         <nav aria-label="Main navigation"><a href="#library">Materials</a></nav>
-        <a className="header-action" href="https://english-learning-studio.toefl-lab.chatgpt.site" aria-label="Return to English Learning Studio home">← Studio Home</a>
+        <a className="header-action" href="https://toefl-writing-test-2026.toefl-lab.chatgpt.site/lab.html" aria-label="Return to S/T Lab home">← S/T Lab Home</a>
       </header>
 
       <section className="hero" id="top">
