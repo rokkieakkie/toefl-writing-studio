@@ -151,5 +151,53 @@
       "reach relevant consumers"
     ],
     "sourceDocumentUrl": ""
+  },
+  {
+    "lesson": 33,
+    "title": "Handwritten and Oral Exams",
+    "professorName": "Dr. Nguyen",
+    "professor": "Because students can easily use AI to write essays, some schools are returning to handwritten exams in class and oral presentations instead of take-home assignments. Is this the right response to AI in education? Why or why not?",
+    "posts": [
+      {
+        "name": "Emma",
+        "text": "Yes. Handwritten and oral exams show what students really understand. Teachers can't tell anymore whether a take-home essay was written by a student or by AI."
+      },
+      {
+        "name": "Lucas",
+        "text": "It feels like going backward. In the real world, people write on computers and use AI tools. Schools should design assignments where students use AI but explain their own thinking."
+      }
+    ],
+    "instructions": "Read the professor’s question and the two classmates’ responses. Write a response that contributes to the academic discussion. In the test, you will have 10 minutes. An effective response will contain at least 100 words.",
+    "models": [
+      {
+        "label": "COMBINE IN-CLASS EXAMS WITH AI PROJECTS",
+        "text": "I understand Lucas's point that schools shouldn't ignore the tools students will use in the real world, but I think Emma is closer to the right answer, with one important addition. Handwritten and oral exams are valuable because they reveal what a student can do without help, and that is exactly what teachers need to know before they can guide learning. However, schools don't have to choose only one approach. A balanced system could use in-class exams to check core skills, while still allowing AI in certain projects where students must explain and defend their choices in a short interview. For example, in my history class last semester, we used AI to collect sources, but then we had to present our argument orally. That way, we learned how to use AI responsibly and still proved that the ideas were our own."
+      }
+    ],
+    "clues": [
+      {
+        "name": "Emma",
+        "items": [
+          "Show what students really understand without help",
+          "Prevent unfair grades from AI-written essays",
+          "Help teachers see which skills each student needs to improve"
+        ]
+      },
+      {
+        "name": "Lucas",
+        "items": [
+          "Prepare students for computer and AI use in the real world",
+          "Teach students to use AI responsibly",
+          "Check thinking by asking students to explain their AI-supported work"
+        ]
+      }
+    ],
+    "expressions": [
+      "reveal what students can do on their own",
+      "rely too much on AI tools",
+      "use AI responsibly",
+      "explain and defend their choices"
+    ],
+    "sourceDocumentUrl": ""
   }
 ]
