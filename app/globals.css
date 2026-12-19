@@ -905,3 +905,18 @@ footer { padding: 35px 5vw; display: flex; justify-content: space-between; gap: 
 .template-lesson-print-bar button:last-child { background: var(--blue-dark); }
 .template-lesson-print-bar button:focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; }
 @media print { .template-lesson-print-bar { display: none !important; } }
+/* Essay Revision lessons */
+.revision-essay { line-height: 1.9; }
+.revision-essay sup { font-weight: 700; color: #2f3f73; margin-right: 2px; }
+.revision-flag { background: #fff1c2; border-radius: 4px; padding: 1px 2px; }
+.revision-transitions { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 8px 18px; margin-top: 14px; }
+.revision-transitions p { margin: 0; }
+.revision-transitions b { display: block; font-size: .85em; }
+.revision-lines { margin-top: 22px; }
+.revision-lines > span { font-weight: 700; font-size: .8rem; letter-spacing: .08em; }
+.revision-lines > div { border-bottom: 1px solid #c9ced8; height: 34px; }
+.revision-fixes ol { padding-left: 1.2em; }
+.revision-fixes li { margin-bottom: 12px; }
+.revision-fixes li p { margin: 4px 0; }
+.revision-better { color: #b3261e; font-weight: 600; }
+@media print { .revision-flag { print-color-adjust: exact; -webkit-print-color-adjust: exact; } }
