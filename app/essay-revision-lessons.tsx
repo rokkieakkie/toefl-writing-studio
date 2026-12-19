@@ -36,7 +36,7 @@ export default function EssayRevisionMaterial({ number, onPrint }: { number: num
       <section className="discussion-professor"><span>{item.professorName}</span><p style={{ whiteSpace: "pre-line" }}>{item.professor}</p></section>
       <div className="discussion-viewpoints discussion-viewpoints-no-clues">{item.posts.map(post => <article key={post.name}><span>{post.name}</span><p>{post.text}</p></article>)}</div>
       <section className="writing-sample revision-student-essay"><span>STUDENT RESPONSE · REVISE THIS</span>{numbered(false)}</section>
-      <section className="discussion-template">
+      <section className="discussion-template revision-checklist">
         <span>REVISION CHECKLIST</span><h3>What to fix</h3>
         <div className="discussion-template-steps">
           <article><b>1. The reason</b><p>Does the reason explain <strong>WHY</strong>? Or does it only say the opinion again with “better,” “good,” or “the best”?</p></article>
@@ -44,16 +44,16 @@ export default function EssayRevisionMaterial({ number, onPrint }: { number: num
         </div>
         <div className="revision-transitions">{transitions.map(([use, words]) => <p key={use}><b>{use}</b>{words}</p>)}</div>
       </section>
-      <section className="revision-lines"><span>MY REVISED RESPONSE</span>{Array.from({ length: 12 }, (_, i) => <div key={i} />)}</section>
+      <section className="revision-lines"><span>MY REVISED RESPONSE</span>{Array.from({ length: 14 }, (_, i) => <div key={i} />)}</section>
       <div className="student-print-footer"><button onClick={() => onPrint("student")}>Print student page</button></div>
     </section>
     <section className="full-material writing-material discussion-teacher-page template-print-safe">
       <div className="material-title-row"><div><span>TEACHER’S PAGE · ESSAY REVISION · ACADEMIC DISCUSSION</span><h2>{title} – Answer Key</h2></div><button onClick={() => onPrint("teacher")}>Print teacher’s page</button></div>
       <section className="writing-sample revision-student-essay"><span>STUDENT RESPONSE · SENTENCES TO FIX ARE HIGHLIGHTED</span>{numbered(true)}</section>
+      <section className="writing-sample revision-model"><span>REVISED RESPONSE</span><p>{item.model}</p></section>
       <section className="teacher-useful-expressions revision-fixes"><span>WHAT TO FIX</span><h3>Problems and better versions</h3>
         <ol>{item.fixes.map(fix => <li key={fix.sentence}><b>Sentence {fix.sentence}</b><p>{fix.problem}</p><p className="revision-better">→ {fix.better}</p></li>)}</ol>
       </section>
-      <section className="writing-sample"><span>REVISED RESPONSE</span><p>{item.model}</p></section>
     </section>
   </>;
 }
