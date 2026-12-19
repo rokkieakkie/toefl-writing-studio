@@ -1,0 +1,90 @@
+[
+  {
+    "number": 1,
+    "lesson": 12,
+    "title": "Work Schedules",
+    "professorName": "Professor",
+    "professor": "Flexible and fixed work schedules are two ways in which employers can structure their employees’ work hours. A fixed work schedule requires employees to work the same hours each day, while a flexible work schedule allows them to adjust their working hours to fit their personal needs. Which work schedule do you believe is more helpful for improving employees’ productivity: a flexible work schedule or a fixed work schedule? Why?",
+    "posts": [
+      { "name": "Hannah", "text": "I would give employees the option to choose their own hours. These days, many people value work-life balance. Flexible working hours provide that, and employers end up with happier workers as a result. That is why I think allowing employees to set their own schedules would lead to an increase in overall productivity." },
+      { "name": "Damina", "text": "I think it would be hard for employees to collaborate and get to know one another if they were all working different hours. The work process could also become less efficient because it would take longer to get answers to questions and solve problems. Furthermore, it would be difficult to hold emergency group meetings if some people were not present." }
+    ],
+    "weak": [
+      "I find Hannah’s viewpoint more convincing.",
+      "This is because a flexible schedule is better for employees than a fixed schedule.",
+      "My uncle concentrates better in the evening, and his flexible schedule allows him to finish his work faster and spend time with his family.",
+      "Damina mentions that different working hours can make it difficult for colleagues to cooperate or hold meetings.",
+      "And a company can set a few core hours when everyone must be at work, so meetings can still take place.",
+      "So flexible schedules are good for employees."
+    ],
+    "fixes": [
+      { "sentence": 1, "problem": "Opening transition missing. The response jumps to Hannah without recognizing Damina’s view.", "better": "While I understand Damina’s concern, I find Hannah’s viewpoint more convincing." },
+      { "sentence": 2, "problem": "The reason only repeats the opinion (“better”). It never says WHY a flexible schedule improves productivity.", "better": "This is because a flexible schedule lets employees work during the hours when they focus best, which makes them more efficient." },
+      { "sentence": 3, "problem": "No signal that this is an example.", "better": "For example, my uncle concentrates better in the evening, so his flexible schedule allows him to finish his work faster and still spend time with his family." },
+      { "sentence": 5, "problem": "“And” does not show disagreement. The answer to Damina needs a contrast transition.", "better": "However, a company can set a few core hours when everyone must be at work, so meetings can still take place." },
+      { "sentence": 6, "problem": "“So” is informal, and “good for employees” is vague. The conclusion must answer the question: productivity.", "better": "Therefore, flexible schedules can improve productivity while also giving employees a better work-life balance." }
+    ],
+    "model": "While I understand Damina’s concern, I find Hannah’s viewpoint more convincing. This is because a flexible schedule lets employees work during the hours when they focus best, which makes them more efficient. For example, my uncle concentrates better in the evening, so his flexible schedule allows him to finish his work faster and still spend time with his family. Damina mentions that different working hours can make it difficult for colleagues to cooperate or hold meetings. However, a company can set a few core hours when everyone must be at work, so meetings can still take place. Therefore, flexible schedules can improve productivity while also giving employees a better work-life balance."
+  },
+  {
+    "number": 2,
+    "lesson": 19,
+    "title": "Teaching Methods",
+    "professorName": "Professor",
+    "professor": "Today, I want to look at effective teaching methods. The approach used by teachers can significantly affect students’ academic achievements. But which teaching method is the best? Is it the use of questioning and answering to encourage participation? Is it a problem-solving approach that enables students to resolve the challenges they face? Or is it an experimental approach that allows students to directly observe and verify outcomes? Which approach is the most effective, and why?",
+    "posts": [
+      { "name": "Eva", "text": "I would argue that the best teaching method is the use of questioning and answering to encourage participation. This approach promotes active engagement and critical thinking among students. Inspiring them to think deeply and articulate their thoughts through questioning stimulates learning and helps them develop problem-solving skills." },
+      { "name": "Toby", "text": "An experimental approach would potentially yield the best academic results. By actively participating in a scientific process, students gain firsthand experience in analyzing data. Students can use this process to develop a deeper conceptual understanding of the subject matter by directly observing cause-and-effect relationships and verifying outcomes." }
+    ],
+    "weak": [
+      "I agree with Toby’s viewpoint.",
+      "This is because the experimental approach is the most effective teaching method.",
+      "My middle school science teacher always had us do experiments after we learned the basic concepts.",
+      "When we studied plants, we gave each plant a different amount of water and sunlight to find out which factor mattered most for growth.",
+      "Also, I understood the concept better and remembered it, because I had seen the results with my own eyes.",
+      "Eva mentions that questioning can develop critical thinking.",
+      "In science, what students observe directly is often more convincing than a discussion.",
+      "In conclusion, experiments are the best."
+    ],
+    "fixes": [
+      { "sentence": 1, "problem": "Opening transition missing. Recognize Eva first, then turn to Toby.", "better": "Eva’s point may be valid in some ways. However, I agree with Toby’s viewpoint." },
+      { "sentence": 2, "problem": "The reason repeats the question’s words (“most effective”). It never explains WHY experiments work.", "better": "This is because an experimental approach lets students see cause and effect for themselves, so they understand a concept more deeply, especially in science." },
+      { "sentence": 3, "problem": "No signal that this is an example.", "better": "For example, my middle school science teacher always had us do experiments after we learned the basic concepts." },
+      { "sentence": 5, "problem": "“Also” adds a new point, but this sentence is the RESULT of the experiment.", "better": "As a result, I not only understood the concept better but also remembered it, because I had seen the results with my own eyes." },
+      { "sentence": 7, "problem": "Contrast transition missing. Without it, the reader cannot tell this disagrees with Eva.", "better": "However, in science, what students observe directly is often more convincing than a discussion." },
+      { "sentence": 8, "problem": "The conclusion is abrupt and vague (“the best”). Link it back to the reasons.", "better": "For these reasons, I think experimental methods are the most effective because students learn by seeing real results." }
+    ],
+    "model": "Eva’s point may be valid in some ways. However, I agree with Toby’s viewpoint. This is because an experimental approach lets students see cause and effect for themselves, so they understand a concept more deeply, especially in science. For example, my middle school science teacher always had us do experiments after we learned the basic concepts. When we studied plants, we gave each plant a different amount of water and sunlight to find out which factor mattered most for growth. As a result, I not only understood the concept better but also remembered it, because I had seen the results with my own eyes. Eva mentions that questioning can develop critical thinking. However, in science, what students observe directly is often more convincing than a discussion. For these reasons, I think experimental methods are the most effective because students learn by seeing real results."
+  },
+  {
+    "number": 3,
+    "lesson": 29,
+    "title": "Animals in Zoos",
+    "professorName": "Professor",
+    "professor": "Animal rights are grounded in legal and moral principles, and they have inspired an ongoing debate in biology. One issue that continually arises is whether animals should be kept in zoos. Some people argue that zoos protect animals, while others insist that animals should live in their natural habitats. What do you think about zoos? Are they beneficial or harmful to animals? Why?",
+    "posts": [
+      { "name": "Kim", "text": "I think zoos are beneficial to animals. For one thing, zoos offer veterinary care for sick animals that have been injured or abandoned in the wild. Zoos also provide a safe environment for endangered species to breed and have saved many species from extinction. Modern zoos emphasize conservation and education, and they offer many opportunities to learn about the animals there." },
+      { "name": "David", "text": "I strongly disagree with Kim’s claim that zoos prioritize conservation and education. In my opinion, they are operated mainly to entertain people at the expense of animals. Animals confined in zoos do not have the space that they would have in their natural habitats. Their small exhibition areas are designed to help visitors see them, not to allow the animals to live and behave as they would in the wild." }
+    ],
+    "weak": [
+      "I find David’s idea more convincing.",
+      "This is because zoos are harmful to animals.",
+      "When I visited a zoo, I saw an elephant in a narrow enclosure that barely moved the whole time.",
+      "However, there were only a few bushes and trees, so the space looked nothing like the place where elephants naturally live.",
+      "Kim mentions that modern zoos emphasize education.",
+      "Also, many zoos focus more on entertaining visitors than on teaching them.",
+      "Enclosures often have large glass walls designed mainly so that people can see the animals easily.",
+      "Therefore, zoos are bad."
+    ],
+    "fixes": [
+      { "sentence": 1, "problem": "Opening transition missing. Recognize Kim’s opinion first.", "better": "While I understand Kim’s opinion, I find David’s idea more convincing." },
+      { "sentence": 2, "problem": "The reason only repeats the opinion (“harmful”). It never says WHY zoos harm animals.", "better": "This is because zoos often keep animals in small spaces that limit their movement, so the animals cannot behave as they would in their natural habitats." },
+      { "sentence": 3, "problem": "No signal that this is an example.", "better": "For example, when I visited a zoo, I saw an elephant in a narrow enclosure that barely moved the whole time." },
+      { "sentence": 4, "problem": "“However” shows contrast, but this sentence ADDS another problem.", "better": "In addition, there were only a few bushes and trees, so the space looked nothing like the place where elephants naturally live." },
+      { "sentence": 6, "problem": "“Also” agrees with Kim. The answer to Kim needs a contrast transition.", "better": "However, many zoos focus more on entertaining visitors than on teaching them." },
+      { "sentence": 7, "problem": "This supports the sentence before it. Show that with a transition.", "better": "For instance, enclosures often have large glass walls designed mainly so that people can see the animals easily." },
+      { "sentence": 8, "problem": "“Bad” is vague. The conclusion should repeat the stance with its reason.", "better": "Therefore, I believe zoos are harmful to animals because they are designed for human entertainment rather than for the animals’ well-being." }
+    ],
+    "model": "While I understand Kim’s opinion, I find David’s idea more convincing. This is because zoos often keep animals in small spaces that limit their movement, so the animals cannot behave as they would in their natural habitats. For example, when I visited a zoo, I saw an elephant in a narrow enclosure that barely moved the whole time. In addition, there were only a few bushes and trees, so the space looked nothing like the place where elephants naturally live. Kim mentions that modern zoos emphasize education. However, many zoos focus more on entertaining visitors than on teaching them. For instance, enclosures often have large glass walls designed mainly so that people can see the animals easily. Therefore, I believe zoos are harmful to animals because they are designed for human entertainment rather than for the animals’ well-being."
+  }
+]
