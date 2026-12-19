@@ -920,3 +920,13 @@ footer { padding: 35px 5vw; display: flex; justify-content: space-between; gap: 
 .revision-fixes li p { margin: 4px 0; }
 .revision-better { color: #b3261e; font-weight: 600; }
 @media print { .revision-flag { print-color-adjust: exact; -webkit-print-color-adjust: exact; } }
+/* Essay Revision print: keep the checklist on page 1, writing lines on their own page */
+@media print {
+  .revision-student-essay, .discussion-student-page .discussion-template, .revision-fixes li, .revision-transitions p { break-inside: avoid; page-break-inside: avoid; }
+  .revision-transitions { grid-template-columns: repeat(3, 1fr); gap: 4px 12px; margin-top: 8px; font-size: 10pt; }
+  .revision-transitions b { font-size: 9pt; }
+  .revision-checklist { break-before: page; page-break-before: always; }
+  .revision-lines { margin-top: 18px; }
+  .revision-lines > div { height: 36px; }
+  .revision-model { break-inside: avoid; page-break-inside: avoid; }
+}
