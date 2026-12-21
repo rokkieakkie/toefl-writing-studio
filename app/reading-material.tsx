@@ -35,7 +35,7 @@ function AcademicSheet({ item, answers }: { item: Reading; answers: boolean }) {
         <h4>Notes</h4>
         <dl>{item.notes.map(({term, meaning}) => <div key={term}>
           <dt>{term}</dt>
-          <dd lang="ko">{meaning}</dd>
+          <dd lang={/[\uac00-\ud7a3]/.test(meaning) ? "ko" : "en"}>{meaning}</dd>
         </div>)}</dl>
       </aside>
     </div> : passage}
