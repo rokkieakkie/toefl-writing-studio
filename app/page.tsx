@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useMemo, useRef, useState, type ReactNode } from "react";
+import ReadingMaterial from "./reading-material";
 import BuildSentenceMaterial from "./build-sentence-material";
 import AdditionalWritingLessonMaterial from "./additional-writing-lessons";
 import EssayRevisionMaterial from "./essay-revision-lessons";
@@ -437,7 +438,7 @@ const reviewTests = {
   },
 } as const;
 
-const printDataKeys = ["printDay5", "printSpeaking", "printEmailWriting", "printDiscussionWriting", "printBuildSentence"] as const;
+const printDataKeys = ["printDay5", "printSpeaking", "printEmailWriting", "printDiscussionWriting", "printBuildSentence", "printReading"] as const;
 
 type PrintSetting = { key: typeof printDataKeys[number]; value: string };
 
@@ -476,7 +477,7 @@ function printCurrentPage(setting?: PrintSetting) {
     const printUrl = new URL(window.location.href);
     printUrl.searchParams.set("print", "1");
     const selectedResource = document.querySelector<HTMLElement>("main")?.dataset.selectedResource;
-    if (selectedResource) printUrl.searchParams.set("resource", selectedResource);
+    if (selectedResource && setting?.key !== "printReading") printUrl.searchParams.set("resource", selectedResource);
     if (setting) {
       printUrl.searchParams.set("printKey", setting.key);
       printUrl.searchParams.set("printValue", setting.value);
@@ -502,7 +503,9 @@ function printCurrentPage(setting?: PrintSetting) {
     return;
   }
 
-  const selector = setting?.key === "printBuildSentence"
+  const selector = setting?.key === "printReading"
+    ? ".rd-sheet"
+    : setting?.key === "printBuildSentence"
     ? `.build-sentence-${setting.value}-page`
     : setting?.key === "printDiscussionWriting"
     ? `.discussion-${setting.value === "samples" ? "samples" : setting.value}-page`
@@ -515,6 +518,7 @@ function printCurrentPage(setting?: PrintSetting) {
   document.getElementById("studio-print-root")?.remove();
   const printable = selector ? document.querySelector(selector) : null;
   let printRoot: HTMLElement | null = null;
+  let fitReading: (() => void) | undefined;
   if (printable) {
     printRoot = document.createElement("div");
     printRoot.id = "studio-print-root";
@@ -523,6 +527,23 @@ function printCurrentPage(setting?: PrintSetting) {
     copy.querySelectorAll("button, .student-print-footer, .material-actions").forEach(node => node.remove());
     printRoot.appendChild(copy);
     document.body.appendChild(printRoot);
+    if (setting?.key === "printReading") {
+      // Measure the complete sheet, including answers and book reference.
+      // Reserve 7 mm for font metrics and printer rounding on a 277 mm page.
+      printRoot.classList.add("rd-measure");
+      const maxHeight = 270 * 96 / 25.4;
+      copy.style.lineHeight = "1.24";
+      fitReading = () => {
+        if (!copy.getBoundingClientRect().width) return;
+        for (let size = 11.5; size >= 7; size -= 0.25) {
+          copy.style.fontSize = size + "pt";
+          if (copy.getBoundingClientRect().height <= maxHeight && copy.scrollWidth <= copy.clientWidth) break;
+        }
+      };
+      fitReading();
+      window.addEventListener("beforeprint", fitReading);
+      printRoot.classList.remove("rd-measure");
+    }
   }
 
   const body = document.body;
@@ -534,6 +555,7 @@ function printCurrentPage(setting?: PrintSetting) {
   const cleanUp = () => {
     printDataKeys.forEach((key) => delete body.dataset[key]);
     delete body.dataset.studioPrint;
+    if (fitReading) window.removeEventListener("beforeprint", fitReading);
     printRoot?.remove();
     window.removeEventListener("afterprint", cleanUp);
   };
@@ -1900,12 +1922,12 @@ function AgreementLesson1Material() {
 
 const basicDiscussionTemplates = [
   {
-    title: "Agree and add a point",
-    text: "I believe [answer to the professor’s question]. I agree with [Name]’s point that [related idea from the discussion]. I would add that [your own explanation]. For example, [specific example with supporting details]. As a result, [result or impact connected to your main point].",
+    title: "Direct Answer",
+    text: "I think [answer to the question]. This is because [reason]. For example, [specific example]. [Explain the example in more detail.] As a result, [result or impact].",
   },
   {
-    title: "Answer the question directly",
-    text: "I think [answer to the question]. This is because [reason]. For example, [specific example]. [Explain the example in more detail.] As a result, [result or impact].",
+    title: "Agreement + Additional Idea",
+    text: "I believe [answer to the professor’s question]. I agree with [Name]’s point that [related idea from the discussion]. I would add that [your own explanation]. For example, [specific example with supporting details]. As a result, [result or impact connected to your main point].",
   },
   {
     title: "Agree and explain why",
@@ -2933,12 +2955,12 @@ function CancelCultureBackgroundPage() {
 function NomadicLifestyleStudentModels() {
   return <>
     <section className="writing-sample incorporating-lesson-sample" data-template="1">
-      <span>TEMPLATE 1 · AGREEMENT + ADDITIONAL IDEA</span>
-      <p><strong>I believe</strong> a major disadvantage of a nomadic lifestyle is the difficulty of building lasting relationships. <strong>I agree with Kelly’s point that</strong> people may feel disconnected in unfamiliar places. <strong>I would add that</strong> frequent moves can also prevent new friendships from becoming close. <strong>For example,</strong> a remote worker who moves every few months might join a local sports club and start making friends. Before they have enough time to build trust and share experiences, the worker moves away. Keeping in touch online may be difficult because of time differences and busy schedules. <strong>As a result,</strong> the worker may have many casual contacts but few close friends to turn to for support.</p>
+      <span>TEMPLATE 1 · DIRECT ANSWER</span>
+      <p><strong>I think</strong> a major disadvantage of a nomadic lifestyle is the difficulty of building lasting relationships. <strong>This is because</strong> close friendships usually develop through regular contact and shared experiences. People who move frequently may leave before these relationships become strong. <strong>For example,</strong> a remote worker might join a local sports club and enjoy spending time with the other members. After a few months, however, the worker moves to another city and has to start making friends again. Online messages can help people stay in touch, but they do not provide the same opportunities to spend time together. <strong>As a result,</strong> frequent moves can leave people feeling lonely and without close friends nearby.</p>
     </section>
     <section className="writing-sample incorporating-lesson-sample" data-template="2">
-      <span>TEMPLATE 2 · DIRECT ANSWER</span>
-      <p><strong>I think</strong> a major disadvantage of a nomadic lifestyle is the difficulty of building lasting relationships. <strong>This is because</strong> close friendships usually develop through regular contact and shared experiences. People who move frequently may leave before these relationships become strong. <strong>For example,</strong> a remote worker might join a local sports club and enjoy spending time with the other members. After a few months, however, the worker moves to another city and has to start making friends again. Online messages can help people stay in touch, but they do not provide the same opportunities to spend time together. <strong>As a result,</strong> frequent moves can leave people feeling lonely and without close friends nearby.</p>
+      <span>TEMPLATE 2 · AGREEMENT + ADDITIONAL IDEA</span>
+      <p><strong>I believe</strong> a major disadvantage of a nomadic lifestyle is the difficulty of building lasting relationships. <strong>I agree with Kelly’s point that</strong> people may feel disconnected in unfamiliar places. <strong>I would add that</strong> frequent moves can also prevent new friendships from becoming close. <strong>For example,</strong> a remote worker who moves every few months might join a local sports club and start making friends. Before they have enough time to build trust and share experiences, the worker moves away. Keeping in touch online may be difficult because of time differences and busy schedules. <strong>As a result,</strong> the worker may have many casual contacts but few close friends to turn to for support.</p>
     </section>
     <section className="writing-sample incorporating-lesson-sample" data-template="5">
       <span>TEMPLATE 5 · SITUATION FIRST</span>
@@ -2956,13 +2978,13 @@ function NomadicLifestyleTeacherGuide() {
     <span>TEMPLATES 1, 2, 5 &amp; 6</span>
     <h3>Develop the Chosen Disadvantage</h3>
     <ul>
-      <li><strong>1 · Agreement + additional idea:</strong> answer → connect to a relevant point from Claire or Kelly → add your explanation → example → result. For example, extend Kelly’s point about connection to lasting friendships, or Claire’s point about support to practical help.</li>
-      <li><strong>2 · Direct answer:</strong> name the disadvantage → explain why → give a specific example and details → show the result.</li>
+      <li><strong>1 · Direct answer:</strong> name the disadvantage → explain why → give a specific example and details → show the result.</li>
+      <li><strong>2 · Agreement + additional idea:</strong> answer → connect to a relevant point from Claire or Kelly → add your explanation → example → result. For example, extend Kelly’s point about connection to lasting friendships, or Claire’s point about support to practical help.</li>
       <li><strong>5 · Situation first:</strong> describe frequent moves and the difficulty they create → give an example → explain its effect → identify the disadvantage in the conclusion.</li>
       <li><strong>6 · Hook first:</strong> introduce the appeal of a nomadic lifestyle → transition to a disadvantage → explain why → example → result.</li>
     </ul>
     <p><strong>Hook for 6:</strong> In today’s globalized world, many people find the idea of living and working in different places attractive. <strong>However, I believe</strong> a major disadvantage of this lifestyle is [chosen disadvantage].</p>
-    <p>The hook introduces nomadic life itself. Here, <strong>However</strong> moves from its attraction to a drawback; a counterargument is not needed. Templates 2, 5, and 6 can develop any of the six options directly.</p>
+    <p>The hook introduces nomadic life itself. Here, <strong>However</strong> moves from its attraction to a drawback; a counterargument is not needed. Templates 1, 5, and 6 can develop any of the six options directly.</p>
   </section>;
 }
 
@@ -4467,7 +4489,7 @@ const siteConfigs = {
     intro: "Build a Sentence, Academic Discussion, and Email Writing lessons with copy-friendly student pages and separate teacher materials.",
     footer: "Build a Sentence · Discussion Writing · Email Writing · Student Pages · Teacher Pages",
     catalog: "TOEFL" as Catalog,
-    types: ["All", "Build a Sentence", "Discussion Writing", "Email Writing"],
+    types: ["All", "Build a Sentence", "Discussion Writing", "Email Writing", "TOEFL Reading"],
     matches: (resource: Resource) => resource.catalog === "TOEFL" && (resource.subcategory === "Build a Sentence" || resource.subcategory === "Discussion Writing" || resource.subcategory === "Email Writing"),
   },
 } as const;
@@ -4478,6 +4500,8 @@ export default function Home() {
   const hasAutoPrintedRef = useRef(false);
   const [subcategory, setSubcategory] = useState("All");
   const [query, setQuery] = useState("");
+  const [reading, setReading] = useState("1");
+  const isReading = subcategory === "TOEFL Reading";
   const [selectedResource, setSelectedResource] = useState<Resource>(siteResources[0]);
 
   const visibleResources = useMemo(() => siteResources.filter((resource) => {
@@ -4490,6 +4514,19 @@ export default function Home() {
 
   useEffect(() => {
     const params = new URLSearchParams(window.location.search);
+    if (params.has("reading")) {
+      setReading(params.get("reading") || "1");
+      setSubcategory("TOEFL Reading");
+      window.setTimeout(() => document.getElementById("library")?.scrollIntoView(), 0);
+      if (params.get("print") === "1" && window.self === window.top) {
+        window.setTimeout(() => {
+          if (hasAutoPrintedRef.current) return;
+          hasAutoPrintedRef.current = true;
+          printCurrentPage({key:"printReading",value:params.get("view")==="answers"?"answers":"questions"});
+        }, 800);
+      }
+      return;
+    }
     const material = params.get("material");
     const requestedResource = params.get("resource");
     const laterDiscussionMaterial = /^discussion-lesson-(23|24|25|26|27|28|30|31|32)$/.test(material ?? "");
@@ -4513,6 +4550,14 @@ export default function Home() {
   }, [siteResources]);
 
   const chooseSubcategory = (nextSubcategory: string) => {
+    if (nextSubcategory === subcategory) return;
+    if (nextSubcategory === "TOEFL Reading" || isReading) {
+      setQuery("");
+      const id = new URLSearchParams(window.location.search).get("reading") || reading;
+      setReading(id);
+      const suffix = nextSubcategory === "TOEFL Reading" ? "?reading="+encodeURIComponent(id) : "";
+      window.history.replaceState(null, "", window.location.pathname+suffix+"#library");
+    }
     setSubcategory(nextSubcategory);
   };
 
@@ -4617,7 +4662,7 @@ export default function Home() {
       <section className="hero" id="top">
         <div className="hero-copy">
           <h1>{config.heading.split("\n")[0]}<br /><em>{config.heading.split("\n")[1]}</em></h1>
-          <div className="hero-actions"><a className="button primary" href="#library">Choose a lesson <span>→</span></a></div>
+          <div className="hero-actions"><a className="button primary" href="#library">Choose a lesson <span>→</span></a><a className="button day6-shortcut" href="?reading=1#library" onClick={event=>{event.preventDefault();chooseSubcategory("TOEFL Reading");document.getElementById("library")?.scrollIntoView();}}>TOEFL Reading <span>→</span></a></div>
         </div>
         <div className="hero-board" aria-hidden="true">
           <div className="book-cover"><strong>{config.mark}<br />CLASS<br />STUDIO</strong></div>
@@ -4625,12 +4670,13 @@ export default function Home() {
       </section>
 
       <section className="library-section" id="library">
-        <div className="library-heading"><div><h2>Choose materials</h2></div><label className="search-box"><span aria-hidden="true">⌕</span><input value={query} onChange={(event) => setQuery(event.target.value)} placeholder="Search materials" aria-label="Search materials" /></label></div>
+        <div className="library-heading"><div><h2>{isReading ? "TOEFL Reading" : "Choose materials"}</h2></div><label className="search-box"><span aria-hidden="true">⌕</span><input value={query} onChange={(event) => setQuery(event.target.value)} placeholder={isReading ? "Search reading lessons" : "Search materials"} aria-label="Search materials" /></label></div>
         <div className="level-row" role="group" aria-label="Choose material type">
           <span>MATERIAL TYPE</span>
           {config.types.map((item) => <button key={item} className={subcategory === item ? "active" : ""} onClick={() => chooseSubcategory(item)}>{item}</button>)}
         </div>
-        <ul className="resource-list" aria-label="Writing materials">
+        {isReading && <ReadingMaterial initial={reading} query={query} clear={()=>setQuery("")} print={value=>printCurrentPage({key:"printReading",value})}/>}
+        {!isReading && <ul className="resource-list" aria-label="Writing materials">
           {visibleResources.map((resource) => (
             <li key={resource.contentKey}>
               <button className="resource-row" onClick={() => openResource(resource)} aria-label={`Open ${resource.title}`} aria-pressed={previewResource === resource}>
@@ -4640,8 +4686,8 @@ export default function Home() {
               </button>
             </li>
           ))}
-        </ul>
-        {visibleResources.length === 0 && <p className="empty-state">No materials match your search.</p>}
+        </ul>}
+        {!isReading && visibleResources.length === 0 && <p className="empty-state">No materials match your search.</p>}
         {visibleResources.length > 0 && (
           <aside className="material-preview" aria-live="polite">
             <div className="preview-main"><h3>{previewResource.title}</h3></div>
