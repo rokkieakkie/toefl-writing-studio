@@ -1,5 +1,6 @@
-import { useState } from "react";
+import { useEffect, useState, useSyncExternalStore } from "react";
 import catalog from "./reading-lessons.json";
+import { NoteStore } from "./reading-note-store";
 
 type Reading = typeof catalog.readings[number];
 type Words = typeof catalog.lessons[number];
@@ -69,35 +70,34 @@ function WordsSheet({ item, answers }: { item: Words; answers: boolean }) {
   </>;
 }
 
-const noteKey = (id: string) => "reading-note:" + id;
+const noteStatus = { loading: "Loading…", saving: "Saving…", saved: "Saved", device: "Saved on this device only", signin: "Saved on this device only" };
 
-/* A private memo for one answer page. It is kept in this browser only and,
-   because it sits outside .rd-sheet, it is never printed. */
+/* A private note for one answer page. It sits outside .rd-sheet, so it is never printed. */
 function AnswerNote({ id }: { id: string }) {
   const [open, setOpen] = useState(false);
-  const [text, setText] = useState(() => {
-    try { return window.localStorage.getItem(noteKey(id)) ?? ""; } catch { return ""; }
-  });
-  const [failed, setFailed] = useState(false);
-  function save(value: string) {
-    setText(value);
-    try {
-      if (value) window.localStorage.setItem(noteKey(id), value);
-      else window.localStorage.removeItem(noteKey(id));
-      setFailed(false);
-    } catch { setFailed(true); }
-  }
+  const [note] = useState(() => new NoteStore(id));
+  const { text, status } = useSyncExternalStore(note.subscribe, note.get, note.get);
+  useEffect(() => {
+    const sync = () => { if (document.visibilityState === "visible") note.load(); else note.push(); };
+    sync();
+    document.addEventListener("visibilitychange", sync);
+    return () => { document.removeEventListener("visibilitychange", sync); note.push(); };
+  }, [note]);
   const written = text.trim() !== "";
+  function toggle() {
+    if (open) note.push(); else note.load();
+    setOpen(!open);
+  }
   return <div className="rd-memo">
     <button className="rd-memo-icon" aria-expanded={open} title="Note"
-      aria-label={(open ? "Hide note" : "Open note") + (written ? " (has a memo)" : "")} onClick={()=>setOpen(!open)}>
+      aria-label={(open ? "Hide note" : "Open note") + (written ? " (has a memo)" : "")} onClick={toggle}>
       <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinejoin="round" strokeLinecap="round" aria-hidden="true"><path d="M4 4h16v10l-6 6H4zM20 14h-6v6M8 9h8M8 13h3"/></svg>
       {written && <i/>}
     </button>
     {open && <section className="rd-memo-panel" aria-label="Note">
-      <div><b>Note</b><button onClick={()=>setOpen(false)}>Hide</button></div>
-      <textarea value={text} aria-label="Note text" onChange={event=>save(event.target.value)}/>
-      {failed && <p role="alert">This note could not be saved on this device.</p>}
+      <div><b>Note</b><button onClick={toggle}>Hide</button></div>
+      <textarea value={text} maxLength={20000} readOnly={status==="loading"} aria-label="Note text" onChange={event=>note.edit(event.target.value)}/>
+      <p role="status">{noteStatus[status]}{status==="signin" && <> · <a href={"/signin-with-chatgpt?return_to="+encodeURIComponent("/?reading="+id+"&view=answers")}>Sign in to save everywhere</a></>}</p>
     </section>}
   </div>;
 }
