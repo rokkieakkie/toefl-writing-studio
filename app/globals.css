@@ -957,6 +957,13 @@ footer { padding: 35px 5vw; display: flex; justify-content: space-between; gap: 
 .rd-tools>div { background: white; border:1px solid #c1d3e6; padding: 3px; border-radius: 13px; }
 .rd-tools button { color: var(--blue-dark); }
 .rd-tools .rd-print { display: inline-flex; align-items: center; gap: 9px; background: #17664f; color: white; }
+.rd-memo { position:fixed; top:190px; right:max(10px,calc(50vw - 560px)); z-index:5; }
+.rd-library .rd-memo-icon { position:relative; display:grid; place-items:center; width:44px; height:44px; margin-left:auto; padding:0; box-shadow:0 3px 10px #19324f40; color:#6b5200; background:#ffe89a; }
+.rd-memo-icon i { position:absolute; top:6px; right:6px; width:9px; height:9px; border-radius:50%; background:#d3151e; }
+.rd-memo-panel { position:absolute; top:calc(100% + 8px); right:0; width:min(340px,calc(100vw - 40px)); padding:10px 12px 12px; border:1px solid #e0c465; border-radius:12px; background:#fff9df; box-shadow:0 10px 28px #19324f33; }
+.rd-memo-panel>div { display:flex; justify-content:space-between; align-items:center; color:#6b5200; }
+.rd-memo-panel textarea { display:block; width:100%; height:200px; padding:10px; resize:vertical; font:16px/1.5 Arial,sans-serif; color:#172739; background:white; border:1px solid #e0c465; border-radius:8px; }
+.rd-memo-panel p { margin:8px 0 0; font-size:13px; color:#ae1f22; }
 .rd-library button:not(:disabled):hover { box-shadow: inset 0 0 0 2px #80a2ca; }
 .rd-sheet.full-material { color:#172739; background:#fff; margin:0; padding:clamp(20px,5vw,66px); border-radius: 13px; border: 1px solid #bcd0e5; box-shadow: 0 10px 28px #19324f0d; font: 17px/1.5 Arial, sans-serif; scroll-margin-top: 166px; }
 .rd-head { display:flex; align-items: center; justify-content: space-between; flex-wrap:wrap; gap: 12px; border-bottom:2px solid currentColor; padding-bottom: 15px; }

@@ -69,6 +69,39 @@ function WordsSheet({ item, answers }: { item: Words; answers: boolean }) {
   </>;
 }
 
+const noteKey = (id: string) => "reading-note:" + id;
+
+/* A private memo for one answer page. It is kept in this browser only and,
+   because it sits outside .rd-sheet, it is never printed. */
+function AnswerNote({ id }: { id: string }) {
+  const [open, setOpen] = useState(false);
+  const [text, setText] = useState(() => {
+    try { return window.localStorage.getItem(noteKey(id)) ?? ""; } catch { return ""; }
+  });
+  const [failed, setFailed] = useState(false);
+  function save(value: string) {
+    setText(value);
+    try {
+      if (value) window.localStorage.setItem(noteKey(id), value);
+      else window.localStorage.removeItem(noteKey(id));
+      setFailed(false);
+    } catch { setFailed(true); }
+  }
+  const written = text.trim() !== "";
+  return <div className="rd-memo">
+    <button className="rd-memo-icon" aria-expanded={open} title="Note"
+      aria-label={(open ? "Hide note" : "Open note") + (written ? " (has a memo)" : "")} onClick={()=>setOpen(!open)}>
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinejoin="round" strokeLinecap="round" aria-hidden="true"><path d="M4 4h16v10l-6 6H4zM20 14h-6v6M8 9h8M8 13h3"/></svg>
+      {written && <i/>}
+    </button>
+    {open && <section className="rd-memo-panel" aria-label="Note">
+      <div><b>Note</b><button onClick={()=>setOpen(false)}>Hide</button></div>
+      <textarea value={text} aria-label="Note text" onChange={event=>save(event.target.value)}/>
+      {failed && <p role="alert">This note could not be saved on this device.</p>}
+    </section>}
+  </div>;
+}
+
 export default function ReadingMaterial({ initial, query, clear, print }: {
   initial: string; query: string; clear: () => void; print: (view: string) => void;
 }) {
@@ -116,6 +149,7 @@ export default function ReadingMaterial({ initial, query, clear, print }: {
           Print {answers?"answers":"questions"}
         </button>
       </div>
+      {answers && <AnswerNote key={lesson.id} id={lesson.id}/>}
       <article className="full-material rd-sheet" id="selected-material" aria-live="polite">
         <div className="rd-head">
           <div><span>TOEFL READING &nbsp; / &nbsp; {"passage" in lesson.item ? "Reading "+lesson.id : "Complete the Words"}</span>
