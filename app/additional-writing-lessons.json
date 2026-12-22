@@ -151,5 +151,501 @@
       "reach relevant consumers"
     ],
     "sourceDocumentUrl": ""
+  },
+  {
+    "lesson": 33,
+    "title": "Handwritten and Oral Exams",
+    "professorName": "Dr. Nguyen",
+    "professor": "Because students can easily use AI to write essays, some schools are returning to handwritten exams in class and oral presentations instead of take-home assignments. Is this the right response to AI in education? Why or why not?",
+    "posts": [
+      {
+        "name": "Emma",
+        "text": "Yes. Handwritten and oral exams show what students really understand. Teachers can't tell anymore whether a take-home essay was written by a student or by AI."
+      },
+      {
+        "name": "Lucas",
+        "text": "It feels like going backward. In the real world, people write on computers and use AI tools. Schools should design assignments where students use AI but explain their own thinking."
+      }
+    ],
+    "instructions": "Read the professor’s question and the two classmates’ responses. Write a response that contributes to the academic discussion. In the test, you will have 10 minutes. An effective response will contain at least 100 words.",
+    "models": [
+      {
+        "label": "COMBINE IN-CLASS EXAMS WITH AI PROJECTS",
+        "text": "I understand Lucas's point that schools shouldn't ignore the tools students will use in the real world, but I think Emma is closer to the right answer, with one important addition. Handwritten and oral exams are valuable because they reveal what a student can do without help, and that is exactly what teachers need to know before they can guide learning. However, schools don't have to choose only one approach. A balanced system could use in-class exams to check core skills, while still allowing AI in certain projects where students must explain and defend their choices in a short interview. For example, in my history class last semester, we used AI to collect sources, but then we had to present our argument orally. That way, we learned how to use AI responsibly and still proved that the ideas were our own."
+      }
+    ],
+    "clues": [
+      {
+        "name": "Emma",
+        "items": [
+          "Show what students really understand without help",
+          "Prevent unfair grades from AI-written essays",
+          "Help teachers see which skills each student needs to improve"
+        ]
+      },
+      {
+        "name": "Lucas",
+        "items": [
+          "Prepare students for computer and AI use in the real world",
+          "Teach students to use AI responsibly",
+          "Check thinking by asking students to explain their AI-supported work"
+        ]
+      }
+    ],
+    "expressions": [
+      "reveal what students can do on their own",
+      "rely too much on AI tools",
+      "use AI responsibly",
+      "explain and defend their choices"
+    ],
+    "sourceDocumentUrl": ""
+  },
+  {
+    "lesson": 34,
+    "title": "Labeling AI-Generated Content",
+    "professorName": "Dr. Morgan",
+    "professor": "Social media feeds are now flooded with AI-generated videos and images, sometimes called “AI slop.” Many of them look real, and viewers often cannot tell the difference. Some people argue that platforms should be required to clearly label all AI-generated content. Do you agree? Why or why not?",
+    "posts": [
+      {
+        "name": "Jenna",
+        "text": "Yes. If people can’t tell what’s real, they’ll start believing fake news and fake product reviews. A simple label would protect everyone."
+      },
+      {
+        "name": "Marcus",
+        "text": "Labels sound good, but they won’t work. There’s so much AI content that platforms can’t catch all of it, and people can easily remove the labels. Teaching media literacy is more effective."
+      }
+    ],
+    "instructions": "Read the professor’s question and the two classmates’ responses. Write a response that contributes to the academic discussion. In the test, you will have 10 minutes. An effective response will contain at least 100 words.",
+    "models": [
+      {
+        "label": "REQUIRE LABELS ON AI CONTENT",
+        "text": "I agree with Jenna’s opinion that platforms should be required to label AI-generated content. She mentions that people may believe fake news, and I would add that labels also protect honest creators. When viewers cannot tell what is real, they begin to doubt genuine photographs and videos as well. For example, my aunt once shared a dramatic video of a flooded city with our whole family, and we only learned later that it had been made with AI. A clear label would have stopped her from spreading it. Marcus raises a valid point that platforms cannot catch every fake video. However, an imperfect rule is still better than no rule, just as speed limits are useful even though some drivers ignore them. Labels and media literacy lessons should work together."
+      }
+    ],
+    "clues": [
+      {
+        "name": "Jenna",
+        "items": [
+          "Slow the spread of fake news and false reviews",
+          "Protect older people and children, who are easily fooled",
+          "Help real artists and photographers keep viewers’ trust"
+        ]
+      },
+      {
+        "name": "Marcus",
+        "items": [
+          "Some AI content will be missed, so unlabeled fakes may look real",
+          "People can crop or edit a video to remove its label",
+          "Media literacy helps people judge content on every website"
+        ]
+      }
+    ],
+    "expressions": [
+      "tell the difference between real and fake",
+      "spread false information",
+      "require platforms to label content",
+      "develop media literacy"
+    ],
+    "sourceDocumentUrl": ""
+  },
+  {
+    "lesson": 35,
+    "title": "A Minimum Age for Social Media",
+    "professorName": "Professor Kim",
+    "professor": "Australia recently banned children under 16 from using social media, and several other countries are considering similar laws. Supporters say this protects young people’s mental health, while critics say it limits their freedom. Should governments set a minimum age for social media? Explain your view.",
+    "posts": [
+      {
+        "name": "Sophie",
+        "text": "I support it. Social media is designed to be addictive, and young teens aren’t ready to handle cyberbullying and constant comparison. A clear law makes it easier for parents, too."
+      },
+      {
+        "name": "Ryan",
+        "text": "I think a ban goes too far. Teens use social media to keep in touch with friends and find communities. Many will just lie about their age, so the law won’t really work."
+      }
+    ],
+    "instructions": "Read the professor’s question and the two classmates’ responses. Write a response that contributes to the academic discussion. In the test, you will have 10 minutes. An effective response will contain at least 100 words.",
+    "models": [
+      {
+        "label": "SUPPORT A MINIMUM AGE",
+        "text": "I agree with Sophie’s opinion because young teenagers need time to grow before they face the pressure of social media. She mentions that a law makes things easier for parents. I would add that it also makes things easier for the teenagers themselves. When only one student is not allowed to use an app, that student feels left out, but when nobody in the class has it, there is much less pressure to join. For example, my middle school banned phones during lunch. At first we complained, but within a few weeks people were talking and playing basketball again. Ryan argues that many teens will simply lie about their age. However, a law can still reduce the number of young users, and it forces companies to take age checks seriously."
+      }
+    ],
+    "clues": [
+      {
+        "name": "Sophie",
+        "items": [
+          "Reduce exposure to cyberbullying and constant comparison",
+          "Give parents a clear rule, so there are fewer arguments at home",
+          "Remove the pressure to join because classmates are not using it either",
+          "Protect sleep and study time"
+        ]
+      },
+      {
+        "name": "Ryan",
+        "items": [
+          "Isolated teens may lose supportive online communities",
+          "Teens may move to less safe websites that adults do not watch",
+          "Families, not governments, should decide",
+          "Safer app design and education may work better than a ban"
+        ]
+      }
+    ],
+    "expressions": [
+      "set a minimum age",
+      "be exposed to cyberbullying",
+      "feel left out",
+      "get around the rules"
+    ],
+    "sourceDocumentUrl": ""
+  },
+  {
+    "lesson": 36,
+    "title": "AI Shopping Agents",
+    "professorName": "Dr. Patel",
+    "professor": "AI shopping agents can now compare prices, choose products, and complete purchases for you automatically. Some experts predict that within a few years most online shopping will be done by AI. Would you let an AI agent do your shopping? Why or why not?",
+    "posts": [
+      {
+        "name": "Hannah",
+        "text": "Definitely, at least for everyday things like groceries and toiletries. It saves time, and the AI can find better deals than I can."
+      },
+      {
+        "name": "Leo",
+        "text": "I wouldn’t trust it. The AI might be secretly promoting products from companies that pay for it. Also, choosing what to buy is part of the fun for me."
+      }
+    ],
+    "instructions": "Read the professor’s question and the two classmates’ responses. Write a response that contributes to the academic discussion. In the test, you will have 10 minutes. An effective response will contain at least 100 words.",
+    "models": [
+      {
+        "label": "USE AI AGENTS FOR EVERYDAY SHOPPING",
+        "text": "I agree with Hannah’s opinion that AI agents are useful for everyday shopping. She mentions that they save time and find better deals. I would add that they can also prevent impulse buying. When I open a shopping app to order shampoo, I usually see several advertisements and end up buying snacks or clothes that I never planned to get. An AI agent would buy only the items on my list and stay within my budget. As a result, I would save money as well as time. Leo raises a valid point that an AI might secretly promote certain companies. However, this problem can be managed if users set a spending limit and approve each order before paying. For personal items such as clothes or gifts, I would still prefer to choose for myself."
+      }
+    ],
+    "clues": [
+      {
+        "name": "Hannah",
+        "items": [
+          "Compare many stores in seconds",
+          "Reorder daily items before they run out",
+          "Avoid impulse buying by following a list and a budget",
+          "Help busy, elderly, or disabled people shop easily"
+        ]
+      },
+      {
+        "name": "Leo",
+        "items": [
+          "Recommendations may be influenced by paid companies",
+          "The agent needs private data, such as card details and buying habits",
+          "Mistakes can lead to unwanted orders and returns",
+          "Shopping can be an enjoyable social activity"
+        ]
+      }
+    ],
+    "expressions": [
+      "compare prices automatically",
+      "make impulse purchases",
+      "stay within a budget",
+      "share payment information"
+    ],
+    "sourceDocumentUrl": ""
+  },
+  {
+    "lesson": 37,
+    "title": "Robotaxis",
+    "professorName": "Professor Lewis",
+    "professor": "Driverless “robotaxis” are now operating in more and more cities. Passengers can order a ride with an app, and no human driver is in the car. Do you think robotaxis will make cities better places to live? Explain your opinion.",
+    "posts": [
+      {
+        "name": "Aisha",
+        "text": "Yes. AI drivers don’t get tired or distracted, so there could be far fewer accidents. They could also help elderly people who can no longer drive."
+      },
+      {
+        "name": "Tom",
+        "text": "I’m worried about the drivers who will lose their jobs. And when something goes wrong, it’s not clear who is responsible: the company, the programmer, or the passenger?"
+      }
+    ],
+    "instructions": "Read the professor’s question and the two classmates’ responses. Write a response that contributes to the academic discussion. In the test, you will have 10 minutes. An effective response will contain at least 100 words.",
+    "models": [
+      {
+        "label": "ROBOTAXIS WILL IMPROVE CITIES",
+        "text": "I agree with Aisha’s opinion that robotaxis will make cities better places to live. She mentions that they could help elderly people who can no longer drive. I would add that they could give freedom to anyone who lives far from public transportation. For example, my grandfather stopped driving two years ago, and the nearest bus stop is a twenty-minute walk from his house. Now he often misses doctor’s appointments unless someone in my family can take him. With a robotaxi, he could travel whenever he needed to. Tom argues that many drivers will lose their jobs, and this is a serious concern. However, the change will probably happen gradually, so cities could use part of the profits to train drivers for new jobs, such as maintaining the cars or assisting passengers remotely."
+      }
+    ],
+    "clues": [
+      {
+        "name": "Aisha",
+        "items": [
+          "Reduce accidents caused by tired, drunk, or distracted drivers",
+          "Give elderly and disabled people more independence",
+          "Offer rides late at night or in areas with few buses",
+          "Reduce the need to own a car and build parking lots"
+        ]
+      },
+      {
+        "name": "Tom",
+        "items": [
+          "Taxi and delivery drivers may lose their income",
+          "Responsibility for an accident is unclear",
+          "Technical failures or hacking could be dangerous",
+          "More cars on the road could increase traffic"
+        ]
+      }
+    ],
+    "expressions": [
+      "reduce traffic accidents",
+      "get around independently",
+      "be held responsible for an accident",
+      "lose their source of income"
+    ],
+    "sourceDocumentUrl": ""
+  },
+  {
+    "lesson": 38,
+    "title": "Smart Glasses in Public Places",
+    "professorName": "Dr. Chen",
+    "professor": "Smart glasses with built-in cameras and AI assistants are becoming popular. Some people think they could eventually replace smartphones. However, others worry because the glasses can record people without their knowledge. Should smart glasses be allowed in public places such as classrooms, gyms, and cafés? Why?",
+    "posts": [
+      {
+        "name": "Olivia",
+        "text": "I think so. They can translate signs, give directions, and help people with poor eyesight. Banning them would be like banning phones twenty years ago."
+      },
+      {
+        "name": "Ethan",
+        "text": "Not in every place. In a gym or a classroom, people deserve to know they aren’t being filmed. Businesses and schools should be allowed to ban them."
+      }
+    ],
+    "instructions": "Read the professor’s question and the two classmates’ responses. Write a response that contributes to the academic discussion. In the test, you will have 10 minutes. An effective response will contain at least 100 words.",
+    "models": [
+      {
+        "label": "LIMIT SMART GLASSES IN PRIVATE SETTINGS",
+        "text": "I agree with Ethan’s opinion that smart glasses should not be allowed everywhere. He mentions that people deserve to know they are not being filmed. I would add that the fear of being recorded can change how people behave, even when no one is actually recording. For example, students in my English class often make mistakes when they practice speaking. If a classmate were wearing camera glasses, many of us would stay silent because an embarrassing moment could end up online. As a result, we would learn less. Olivia raises a valid point that the glasses can help people with poor eyesight. However, schools and gyms could make exceptions for medical needs while still banning cameras for everyone else. In open places such as streets and parks, I think smart glasses are acceptable."
+      }
+    ],
+    "clues": [
+      {
+        "name": "Olivia",
+        "items": [
+          "Translate signs and menus for travelers",
+          "Describe surroundings for people with poor eyesight",
+          "Give directions without looking down at a phone",
+          "New technology often seems strange before it becomes normal"
+        ]
+      },
+      {
+        "name": "Ethan",
+        "items": [
+          "People can be recorded without giving permission",
+          "Students could cheat on tests",
+          "People may feel uncomfortable in gyms and changing rooms",
+          "Private videos could be shared online"
+        ]
+      }
+    ],
+    "expressions": [
+      "record someone without permission",
+      "invade people’s privacy",
+      "make an exception for medical needs",
+      "feel uncomfortable being filmed"
+    ],
+    "sourceDocumentUrl": ""
+  },
+  {
+    "lesson": 39,
+    "title": "Switching to Dumbphones",
+    "professorName": "Professor Grant",
+    "professor": "A growing number of young people are switching from smartphones to simple “dumbphones” that can only make calls and send texts. They say it helps them escape endless notifications. Do you think this trend is a smart choice or an unrealistic one? Explain.",
+    "posts": [
+      {
+        "name": "Mia",
+        "text": "It’s smart. Since I switched to a basic phone on weekends, I read more and actually pay attention to my friends. People don’t need apps for everything."
+      },
+      {
+        "name": "Daniel",
+        "text": "It’s unrealistic for most people. Bank apps, school portals, and maps all need a smartphone. It’s better to control your phone use than to give up the technology."
+      }
+    ],
+    "instructions": "Read the professor’s question and the two classmates’ responses. Write a response that contributes to the academic discussion. In the test, you will have 10 minutes. An effective response will contain at least 100 words.",
+    "models": [
+      {
+        "label": "DUMBPHONES ARE UNREALISTIC FOR MOST PEOPLE",
+        "text": "I agree with Daniel’s opinion that giving up smartphones is unrealistic for most people. He mentions that bank apps and school portals require a smartphone. I would add that friends and classmates also depend on group chats to share information. For example, my science team changes its meeting time almost every week, and the news is posted only in our group chat. If I used a dumbphone, I would miss meetings and make extra work for my teammates. Mia argues that a basic phone helps her read more and focus on her friends. That is a real benefit, but people can get the same result by turning off notifications or deleting one or two distracting apps. Learning to control a useful tool is a better long-term skill than avoiding it completely."
+      }
+    ],
+    "clues": [
+      {
+        "name": "Mia",
+        "items": [
+          "Remove the constant distraction of notifications",
+          "Improve sleep, reading, and concentration",
+          "Pay full attention during conversations",
+          "Save money on expensive phones and data plans"
+        ]
+      },
+      {
+        "name": "Daniel",
+        "items": [
+          "Banking, tickets, and school portals often need an app",
+          "Miss important messages in group chats",
+          "Maps and emergency information are useful for safety",
+          "Screen-time limits can give the same benefits"
+        ]
+      }
+    ],
+    "expressions": [
+      "escape endless notifications",
+      "pay full attention to",
+      "rely on apps for daily tasks",
+      "set screen-time limits"
+    ],
+    "sourceDocumentUrl": ""
+  },
+  {
+    "lesson": 40,
+    "title": "AI Companions",
+    "professorName": "Dr. Rivera",
+    "professor": "AI companion apps let users chat with a friendly AI character that remembers their conversations and responds with emotion. Some people say these apps help reduce loneliness. Others believe they may replace real human relationships. Are AI companions more helpful or harmful? Why?",
+    "posts": [
+      {
+        "name": "Grace",
+        "text": "They can be helpful. For someone who has just moved to a new country or lives alone, talking to an AI is better than talking to no one. It might even help them practice social skills."
+      },
+      {
+        "name": "Noah",
+        "text": "I think they’re harmful in the long run. Real friends sometimes disagree with you, but an AI just tells you what you want to hear. People may stop trying to build real friendships."
+      }
+    ],
+    "instructions": "Read the professor’s question and the two classmates’ responses. Write a response that contributes to the academic discussion. In the test, you will have 10 minutes. An effective response will contain at least 100 words.",
+    "models": [
+      {
+        "label": "AI COMPANIONS ARE HARMFUL IN THE LONG RUN",
+        "text": "I agree with Noah’s opinion that AI companions are more harmful than helpful in the long run. He mentions that an AI only tells people what they want to hear. I would add that real friendship requires effort from both sides, and an AI never asks for anything in return. For example, I once had a serious argument with my best friend because I kept canceling our plans. It was uncomfortable, but I learned to apologize and to be more considerate. An AI companion would simply have forgiven me, and I would not have changed. Grace raises a valid point that these apps can comfort people who have just moved to a new country. However, they should be used only for a short time, while people look for clubs, classes, or neighbors who can become real friends."
+      }
+    ],
+    "clues": [
+      {
+        "name": "Grace",
+        "items": [
+          "Offer someone to talk to at any time of day",
+          "Let shy people practice conversation without embarrassment",
+          "Comfort people who live alone or have just moved",
+          "Help language learners practice speaking"
+        ]
+      },
+      {
+        "name": "Noah",
+        "items": [
+          "Always agreeing does not help people grow",
+          "Users may avoid the effort real friendships require",
+          "Private feelings are stored by a company",
+          "People may become emotionally dependent on an app"
+        ]
+      }
+    ],
+    "expressions": [
+      "reduce feelings of loneliness",
+      "build real friendships",
+      "tell people what they want to hear",
+      "become dependent on technology"
+    ],
+    "sourceDocumentUrl": ""
+  },
+  {
+    "lesson": 41,
+    "title": "AI and University Education",
+    "professorName": "Professor Hall",
+    "professor": "Recent surveys show that many college graduates fear AI will replace entry-level jobs, such as junior programmers, assistants, and translators. Given this situation, should universities change what they teach? If so, how?",
+    "posts": [
+      {
+        "name": "Lily",
+        "text": "Yes. Universities should focus less on skills AI can already do, like basic coding, and more on creativity, leadership, and working with people."
+      },
+      {
+        "name": "Jacob",
+        "text": "I partly disagree. Students still need basic skills, or they won’t be able to check whether the AI’s work is correct. Universities should teach these skills and how to use AI together."
+      }
+    ],
+    "instructions": "Read the professor’s question and the two classmates’ responses. Write a response that contributes to the academic discussion. In the test, you will have 10 minutes. An effective response will contain at least 100 words.",
+    "models": [
+      {
+        "label": "TEACH BASIC SKILLS AND AI TOGETHER",
+        "text": "I agree with Jacob’s opinion that universities should teach basic skills together with AI. He mentions that students must be able to check whether the AI’s work is correct. I would add that universities should also give students more real work experience. If AI does the simple tasks that new employees used to do, graduates will have fewer chances to learn on the job. For example, my cousin studied translation, and in her final year she worked with a local museum to correct AI translations of its guidebook. Because she knew both languages well, she found several serious mistakes, and the museum later hired her. Lily argues that creativity and leadership are more important. However, these abilities are difficult to develop without solid knowledge. Universities should therefore build strong foundations first and then use them in real projects."
+      }
+    ],
+    "clues": [
+      {
+        "name": "Lily",
+        "items": [
+          "Human skills, such as leadership and teamwork, are hard to replace",
+          "Avoid spending years on tasks AI can do in seconds",
+          "Prepare students for jobs that do not exist yet",
+          "Use more discussions and group projects"
+        ]
+      },
+      {
+        "name": "Jacob",
+        "items": [
+          "Basic knowledge is needed to find AI’s mistakes",
+          "Strong foundations make creative ideas possible",
+          "Employers want people who can work with AI",
+          "Add internships and real projects to replace lost entry-level experience"
+        ]
+      }
+    ],
+    "expressions": [
+      "replace entry-level jobs",
+      "check the accuracy of AI’s work",
+      "build a strong foundation",
+      "gain hands-on experience"
+    ],
+    "sourceDocumentUrl": ""
+  },
+  {
+    "lesson": 42,
+    "title": "Household Robots",
+    "professorName": "Professor Adams",
+    "professor": "Several companies are now selling humanoid robots designed to do household chores like folding laundry, washing dishes, and tidying rooms. They are still expensive, but prices are expected to fall. Would having a household robot improve people’s lives? Explain your view.",
+    "posts": [
+      {
+        "name": "Chloe",
+        "text": "Absolutely. Busy parents and elderly people could save hours every week and spend that time on things that matter more, like family or hobbies."
+      },
+      {
+        "name": "Owen",
+        "text": "I’m not convinced. A robot with cameras moving around your home raises serious privacy concerns. Also, doing chores teaches children responsibility, and they might lose that."
+      }
+    ],
+    "instructions": "Read the professor’s question and the two classmates’ responses. Write a response that contributes to the academic discussion. In the test, you will have 10 minutes. An effective response will contain at least 100 words.",
+    "models": [
+      {
+        "label": "HOUSEHOLD ROBOTS IMPROVE LIVES",
+        "text": "I agree with Chloe’s opinion that household robots would improve people’s lives. She mentions that busy parents and elderly people could save hours every week. I would add that robots could also reduce arguments at home. In many families, one person does most of the housework and feels that this is unfair. For example, both of my parents work full time, and they often disagree about who should wash the dishes after dinner. If a robot did that job, they could relax and talk with us instead. Owen raises a valid point that chores teach children responsibility. However, children can learn the same lesson in other ways, such as caring for a pet or cooking one meal a week. As for privacy, companies should be required to let owners turn the cameras off."
+      }
+    ],
+    "clues": [
+      {
+        "name": "Chloe",
+        "items": [
+          "Give busy parents more time with their children",
+          "Help elderly people live at home longer",
+          "Reduce arguments about sharing housework",
+          "Do heavy or repetitive jobs that can cause injuries"
+        ]
+      },
+      {
+        "name": "Owen",
+        "items": [
+          "Cameras could record private family life",
+          "Hackers might gain access to the robot",
+          "Children may not learn responsibility or basic life skills",
+          "High prices could benefit only wealthy families"
+        ]
+      }
+    ],
+    "expressions": [
+      "do household chores",
+      "free up time for family",
+      "raise privacy concerns",
+      "teach children responsibility"
+    ],
+    "sourceDocumentUrl": ""
   }
 ]
