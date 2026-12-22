@@ -149,7 +149,7 @@ export default function ReadingMaterial({ initial, query, clear, print }: {
           Print {answers?"answers":"questions"}
         </button>
       </div>
-      {answers && <AnswerNote key={lesson.id} id={lesson.id}/>}
+      {answers && "passage" in lesson.item && <AnswerNote key={lesson.id} id={lesson.id}/>}
       <article className="full-material rd-sheet" id="selected-material" aria-live="polite">
         <div className="rd-head">
           <div><span>TOEFL READING &nbsp; / &nbsp; {"passage" in lesson.item ? "Reading "+lesson.id : "Complete the Words"}</span>
