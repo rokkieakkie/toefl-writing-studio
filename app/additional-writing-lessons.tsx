@@ -7,9 +7,10 @@ export default function AdditionalWritingLessonMaterial({ lesson, onPrint }: { l
   const item = lessons.find(item => item.lesson === lesson)!;
   const [copied, setCopied] = useState(false);
   const title = `Lesson ${lesson} – ${item.title}`;
-  const models = <>{item.models.map((model, index) => <section className="writing-sample" key={index}>
+  const renderModels = (list: typeof item.models) => <>{list.map((model, index) => <section className="writing-sample" key={index}>
     <span>MODEL ESSAY {index + 1} · {model.label}</span><p style={{ whiteSpace: "pre-line" }}>{model.text}</p>
   </section>)}</>;
+  const models = renderModels(item.models);
   async function copyLink() {
     await navigator.clipboard.writeText(`${window.location.origin}${window.location.pathname}?material=discussion-lesson-${lesson}#selected-material`);
     setCopied(true);
@@ -21,15 +22,7 @@ export default function AdditionalWritingLessonMaterial({ lesson, onPrint }: { l
       <p className="instructions">{item.instructions}</p>
       <section className="discussion-professor"><span>{item.professorName}</span><p style={{ whiteSpace: "pre-line" }}>{item.professor}</p></section>
       <div className="discussion-viewpoints discussion-viewpoints-no-clues">{item.posts.map(post => <article key={post.name}><span>{post.name}</span><p>{post.text}</p></article>)}</div>
-      <section className="discussion-template">
-        <span>BASIC ESSAY STRUCTURE</span><h3>Combine Agreement + Counterargument</h3>
-        <div className="discussion-template-steps">
-          <article><b>1. Give your opinion</b><p>I agree with __________’s opinion because ______________________________.</p></article>
-          <article><b>2. Support the opinion</b><p>He/She mentions that ________________________________________________.</p><p>I would add that _________________________________________________.</p></article>
-          <article><b>3. Give an example</b><p>For example, _____________________________________________________.</p><p>As a result, ______________________________________________________.</p></article>
-          <article><b>4. Add a counterargument</b><p>__________ <strong>raises a valid point that / argues that</strong> _________________________________.</p><p>However, _________________________________________________________.</p></article>
-        </div>
-      </section>
+      {renderModels(item.models.slice(0, 1))}
       <div className="student-print-footer"><button onClick={() => onPrint("student")}>Print student page</button></div>
     </section>
     <section className="full-material writing-material discussion-samples-page template-print-safe">
