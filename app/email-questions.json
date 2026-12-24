@@ -1,0 +1,1052 @@
+[
+  {
+    "number": 1,
+    "level": "informal",
+    "title": "Uneven Group Work",
+    "to": "Daniel",
+    "subject": "Our marketing presentation",
+    "recipient": "Daniel",
+    "situation": "You are working on a marketing presentation with three classmates. One of them, Daniel, has not finished his slides and has stopped answering messages in the group chat. The presentation is in five days, and the rest of the group is getting worried.",
+    "tasks": [
+      {
+        "text": "Tell him what the rest of the group has completed",
+        "clues": [
+          "The introduction and the survey results are finished.",
+          "Two classmates have already designed their slides.",
+          "The group has practiced the first half together."
+        ]
+      },
+      {
+        "text": "Explain why his part is important to the presentation",
+        "clues": [
+          "His slides explain the target customers, so the later slides depend on them.",
+          "The professor will grade the group as one team.",
+          "Without his part, the presentation will jump from the problem to the conclusion."
+        ]
+      },
+      {
+        "text": "Offer a way to help him finish on time",
+        "clues": [
+          "Meet at the library tomorrow and work on the slides together.",
+          "Divide his section so that someone else prepares the charts.",
+          "Ask him to send rough notes, and offer to turn them into slides."
+        ]
+      }
+    ]
+  },
+  {
+    "number": 2,
+    "level": "informal",
+    "title": "Film Club Attendance",
+    "to": "Marisol",
+    "subject": "Ideas for the film club",
+    "recipient": "Marisol",
+    "situation": "You are a member of the university film club, which shows a movie every Thursday night. Fewer and fewer people have been coming, and last week only six students attended. The club president, Marisol, has asked members for ideas.",
+    "tasks": [
+      {
+        "text": "Say what you enjoy about the film club",
+        "clues": [
+          "Discovering older or foreign movies you would never choose alone.",
+          "The relaxed discussion after each movie.",
+          "Meeting students from other departments."
+        ]
+      },
+      {
+        "text": "Explain why you think fewer students are attending",
+        "clues": [
+          "Many students have evening classes or part-time jobs on Thursdays.",
+          "The movies are announced too late for people to plan.",
+          "Recent movies have all been the same type."
+        ]
+      },
+      {
+        "text": "Suggest a way to attract more people",
+        "clues": [
+          "Let students vote online for the next movie.",
+          "Hold a theme night with snacks once a month.",
+          "Move the showing to Friday and put up posters around campus."
+        ]
+      }
+    ]
+  },
+  {
+    "number": 3,
+    "level": "informal",
+    "title": "International Food Night",
+    "to": "Kenji",
+    "subject": "International food night",
+    "recipient": "Kenji",
+    "situation": "Your school’s international club is planning a food night at which members cook dishes from different countries. The organizer, Kenji, has invited you to prepare something. You would like to help, but you have never cooked for a large group before.",
+    "tasks": [
+      {
+        "text": "Thank him and describe a dish you would like to make",
+        "clues": [
+          "Vegetable dumplings, which are easy to share.",
+          "A rice dish your grandmother taught you.",
+          "A simple dessert that can be made the day before."
+        ]
+      },
+      {
+        "text": "Explain what worries you about cooking for the event",
+        "clues": [
+          "You do not know how much food to prepare.",
+          "You have only ever cooked for three or four people.",
+          "Some guests may have food allergies."
+        ]
+      },
+      {
+        "text": "Ask for the information or help you need",
+        "clues": [
+          "How many people are expected to come?",
+          "Is there a kitchen or a refrigerator you can use?",
+          "Could another member help you cook or serve the food?"
+        ]
+      }
+    ]
+  },
+  {
+    "number": 4,
+    "level": "informal",
+    "title": "Shared Kitchen",
+    "to": "Priya",
+    "subject": "Keeping our kitchen clean",
+    "recipient": "Priya",
+    "situation": "You share an apartment with a roommate named Priya. You get along well, but she often leaves dirty dishes in the sink for several days. You both have busy schedules this semester, so you rarely have a chance to talk in person.",
+    "tasks": [
+      {
+        "text": "Mention something you like about living with her",
+        "clues": [
+          "She is cheerful and easy to talk to.",
+          "She is quiet when you need to study.",
+          "You enjoy cooking or watching shows together on weekends."
+        ]
+      },
+      {
+        "text": "Explain the problem in the kitchen",
+        "clues": [
+          "Dishes stay in the sink for two or three days.",
+          "There is no space to cook, and there are no clean pans left.",
+          "The kitchen has started to smell."
+        ]
+      },
+      {
+        "text": "Propose a simple plan for keeping the kitchen clean",
+        "clues": [
+          "Each person washes her own dishes before going to bed.",
+          "Take turns cleaning the kitchen each week.",
+          "Put a small schedule on the refrigerator."
+        ]
+      }
+    ]
+  },
+  {
+    "number": 5,
+    "level": "informal",
+    "title": "Trading Shifts",
+    "to": "Mateo",
+    "subject": "Could we trade shifts?",
+    "recipient": "Mateo",
+    "situation": "You work at a café and are scheduled for this Sunday afternoon. An old friend has just told you that she will be in town only on that day. Your coworker Mateo usually works on Tuesday evenings, when you are free.",
+    "tasks": [
+      {
+        "text": "Explain why you need Sunday afternoon off",
+        "clues": [
+          "Your friend moved abroad, and you have not seen her for two years.",
+          "She will be in town for one day only.",
+          "She told you about the visit just last night."
+        ]
+      },
+      {
+        "text": "Ask him to trade shifts with you",
+        "clues": [
+          "You can work his Tuesday evening shift.",
+          "You will tell the manager about the change if he agrees.",
+          "Ask him to answer by Friday so that you can make plans."
+        ]
+      },
+      {
+        "text": "Tell him what he should know about working on Sundays",
+        "clues": [
+          "It gets very busy after lunch, around two o’clock.",
+          "Many families come in, so the tables need cleaning often.",
+          "The supplies arrive in the afternoon and must be put away."
+        ]
+      }
+    ]
+  },
+  {
+    "number": 6,
+    "level": "informal",
+    "title": "A Friend’s Visit",
+    "to": "Hannah",
+    "subject": "Your visit",
+    "recipient": "Hannah",
+    "situation": "Your friend Hannah is planning to visit your city for the first time and will stay for three days. She enjoys art and trying new food but does not like crowded places. She has asked you to help her plan the trip.",
+    "tasks": [
+      {
+        "text": "Express your feelings about her visit",
+        "clues": [
+          "You have wanted to show her your city for a long time.",
+          "You were so happy when you read her message.",
+          "Three days will give you plenty of time to catch up."
+        ]
+      },
+      {
+        "text": "Recommend a place she would enjoy and explain why",
+        "clues": [
+          "A small art museum that is quiet on weekday mornings.",
+          "A street of family restaurants where she can try local dishes.",
+          "An artists’ neighborhood with galleries and few tourists."
+        ]
+      },
+      {
+        "text": "Advise her on something she should do or bring to prepare",
+        "clues": [
+          "Bring comfortable shoes because you will walk a lot.",
+          "Check the weather and pack a light jacket.",
+          "Book museum tickets online to avoid waiting in line."
+        ]
+      }
+    ]
+  },
+  {
+    "number": 7,
+    "level": "informal",
+    "title": "A Borrowed Camera",
+    "to": "Lucas",
+    "subject": "Your camera",
+    "recipient": "Lucas",
+    "situation": "Your friend Lucas lent you his camera for a class project. While you were carrying it home, you dropped it, and now the screen is cracked. The camera still takes pictures. Lucas needs it for a family event in two weeks.",
+    "tasks": [
+      {
+        "text": "Tell him how the camera helped with your project",
+        "clues": [
+          "The photos were much clearer than the ones from your phone.",
+          "Your professor praised the pictures.",
+          "You could take good photos even in low light."
+        ]
+      },
+      {
+        "text": "Explain what happened and apologize",
+        "clues": [
+          "The strap slipped off your shoulder on the stairs.",
+          "The screen is cracked, but the camera still works.",
+          "You should have carried it in its case."
+        ]
+      },
+      {
+        "text": "Say how you plan to solve the problem before his event",
+        "clues": [
+          "You will take it to a repair shop tomorrow and pay for it.",
+          "The shop says the repair will take about five days.",
+          "If it is not ready in time, you will rent a camera for him."
+        ]
+      }
+    ]
+  },
+  {
+    "number": 8,
+    "level": "informal",
+    "title": "Good News from a Friend",
+    "to": "Sofia",
+    "subject": "Your scholarship",
+    "recipient": "Sofia",
+    "situation": "Your friend Sofia has just told you that she won a scholarship to study in another country for a year. You know how hard she worked for it. You are happy for her, but you will miss her, and she leaves in only three weeks.",
+    "tasks": [
+      {
+        "text": "Congratulate her and say why she deserves the scholarship",
+        "clues": [
+          "She studied every night, even during vacations.",
+          "She rewrote her application essay many times.",
+          "She helped other students while keeping her own grades high."
+        ]
+      },
+      {
+        "text": "Tell her how you feel about her leaving",
+        "clues": [
+          "You are proud of her but a little sad.",
+          "Lunch at school will not be the same without her.",
+          "You want to call her every week and hear about her new life."
+        ]
+      },
+      {
+        "text": "Suggest something you could do together before she goes",
+        "clues": [
+          "Have a farewell dinner with your close friends.",
+          "Take a day trip to the beach.",
+          "Go shopping together for the things she needs to pack."
+        ]
+      }
+    ]
+  },
+  {
+    "number": 9,
+    "level": "informal",
+    "title": "Missing a Concert",
+    "to": "Ben",
+    "subject": "Saturday’s concert",
+    "recipient": "Ben",
+    "situation": "You and your friend Ben bought tickets for a concert this Saturday. You have both been looking forward to it for months. However, your parents have just told you that there is an important family gathering that evening, and you have to be there.",
+    "tasks": [
+      {
+        "text": "Explain why you cannot go to the concert",
+        "clues": [
+          "It is your grandmother’s eightieth birthday dinner.",
+          "Relatives are coming from other cities.",
+          "Your parents did not know about the concert when they chose the date."
+        ]
+      },
+      {
+        "text": "Apologize for changing the plan so late",
+        "clues": [
+          "You know he has been excited about it for months.",
+          "You feel terrible about telling him only a few days before.",
+          "You would never cancel for a small reason."
+        ]
+      },
+      {
+        "text": "Suggest what to do with your ticket",
+        "clues": [
+          "He could give it to his brother or another friend.",
+          "You could sell it online and use the money for another concert.",
+          "He does not need to pay you back for the ticket."
+        ]
+      }
+    ]
+  },
+  {
+    "number": 10,
+    "level": "informal",
+    "title": "Choosing a Class",
+    "to": "Aisha",
+    "subject": "Which class to take",
+    "recipient": "Aisha",
+    "situation": "Your friend Aisha will start at your university next semester. She is trying to choose between a drama class and a computer programming class, and she has room for only one of them. You have taken both classes, and she wants your honest opinion.",
+    "tasks": [
+      {
+        "text": "Describe what each class was like",
+        "clues": [
+          "Drama: a lot of group work and a short performance at the end.",
+          "Programming: weekly assignments that took several hours.",
+          "Compare the workload, the teachers, and the class size."
+        ]
+      },
+      {
+        "text": "Recommend one of the classes and explain your choice",
+        "clues": [
+          "Drama is a great way to make friends in the first semester.",
+          "Programming skills are useful in almost any major.",
+          "Connect the choice to her personality or her future plans."
+        ]
+      },
+      {
+        "text": "Give her some advice about starting university",
+        "clues": [
+          "Join one club, but do not sign up for too many.",
+          "Visit professors during office hours early in the semester.",
+          "Use a planner, because deadlines come quickly."
+        ]
+      }
+    ]
+  },
+  {
+    "number": 11,
+    "level": "semi-formal",
+    "title": "Charity Run",
+    "to": "Mr. Kowalski",
+    "subject": "Canceled charity run",
+    "recipient": "the event organizer, Mr. Kowalski",
+    "situation": "You signed up for a five-kilometer charity run that was supposed to take place last Saturday. It was canceled that morning because of a storm, and you have not received any news since then. You paid a registration fee and also collected donations from friends.",
+    "tasks": [
+      {
+        "text": "Explain why you decided to take part in the run",
+        "clues": [
+          "The money goes to a children’s hospital near your home.",
+          "You wanted a goal that would help you exercise regularly.",
+          "A friend ran last year and recommended it."
+        ]
+      },
+      {
+        "text": "Ask whether the run will be held on another date",
+        "clues": [
+          "Has a new date been chosen yet?",
+          "You would still like to run if it is held this spring.",
+          "Weekends in the next two months would suit you."
+        ]
+      },
+      {
+        "text": "Ask what will happen to the fee and the donations",
+        "clues": [
+          "Will the registration fee be used for the new date or returned?",
+          "Your friends want to know whether their donations reached the charity.",
+          "You are happy to let the charity keep your fee."
+        ]
+      }
+    ]
+  },
+  {
+    "number": 12,
+    "level": "semi-formal",
+    "title": "Photography Exhibition",
+    "to": "Ms. Yilmaz",
+    "subject": "Label on my photograph",
+    "recipient": "the exhibition organizer, Ms. Yilmaz",
+    "situation": "Two of your photographs are in a student exhibition at a local arts center. When you visited yesterday, you were happy with how they were displayed. However, you saw that another student’s name was printed under one of them. The exhibition continues for two more weeks.",
+    "tasks": [
+      {
+        "text": "Tell her what you liked about the exhibition",
+        "clues": [
+          "The lighting made the colors look beautiful.",
+          "The photographs were arranged by theme.",
+          "Many visitors stopped to read the descriptions."
+        ]
+      },
+      {
+        "text": "Describe the mistake you found",
+        "clues": [
+          "Name the photograph and say where it is hanging.",
+          "The label shows another student’s name instead of yours.",
+          "The label under your other photograph is correct."
+        ]
+      },
+      {
+        "text": "Ask her to correct it and say when you would like this done",
+        "clues": [
+          "Your family is visiting this weekend, so Friday would be ideal.",
+          "Could the website or the printed program be checked as well?",
+          "You can send the correct title and spelling of your name."
+        ]
+      }
+    ]
+  },
+  {
+    "number": 13,
+    "level": "semi-formal",
+    "title": "Turning Down a Leadership Role",
+    "to": "Ms. Romero",
+    "subject": "Debate team captain",
+    "recipient": "Ms. Romero",
+    "situation": "You have been an active member of the debate team for two years. The team’s advisor, Ms. Romero, has asked you to become captain next semester. You feel honored, but you will be taking several difficult courses and will not have enough time.",
+    "tasks": [
+      {
+        "text": "Express your appreciation for the offer",
+        "clues": [
+          "It means a lot that she trusts you.",
+          "The team has helped you become a more confident speaker.",
+          "You have learned a great deal from her advice."
+        ]
+      },
+      {
+        "text": "Explain why you cannot accept it",
+        "clues": [
+          "You will be taking two advanced science courses.",
+          "A captain needs time to plan practices and travel to competitions.",
+          "You do not want to do the job halfway."
+        ]
+      },
+      {
+        "text": "Recommend another member and say why that person would be a good captain",
+        "clues": [
+          "She is organized and never misses a practice.",
+          "He is patient with new members and explains things clearly.",
+          "You can support the new captain as a regular member."
+        ]
+      }
+    ]
+  },
+  {
+    "number": 14,
+    "level": "semi-formal",
+    "title": "Broken Heater",
+    "to": "Mr. Novak",
+    "subject": "Heater still not working",
+    "recipient": "your building manager, Mr. Novak",
+    "situation": "The heater in your apartment stopped working four days ago. You reported it by phone, and a repair worker came the next day, but the heater broke down again that same night. The weather is expected to get much colder this weekend.",
+    "tasks": [
+      {
+        "text": "Explain what has happened since the heater first stopped working",
+        "clues": [
+          "It stopped four days ago, and you called the same day.",
+          "A worker came the next day, and the heater ran for a few hours.",
+          "It went off again that night and has not worked since."
+        ]
+      },
+      {
+        "text": "Describe how the problem is affecting you",
+        "clues": [
+          "You have to wear a coat indoors.",
+          "You cannot sleep well, and you are catching a cold.",
+          "You have been studying at the library until late because your room is too cold."
+        ]
+      },
+      {
+        "text": "Request a permanent repair and say when someone can enter your apartment",
+        "clues": [
+          "Ask whether the old heater could be replaced.",
+          "You are home after four o’clock on weekdays.",
+          "Ask for a small electric heater until the repair is finished."
+        ]
+      }
+    ]
+  },
+  {
+    "number": 15,
+    "level": "semi-formal",
+    "title": "Summer Away",
+    "to": "Mrs. Abernathy",
+    "subject": "My room in June and July",
+    "recipient": "your landlord, Mrs. Abernathy",
+    "situation": "You rent a room near your university and plan to spend June and July with your family in another city. You do not want to pay for an empty room. A classmate is looking for a place to stay during exactly those two months.",
+    "tasks": [
+      {
+        "text": "Explain your summer plans",
+        "clues": [
+          "You will leave after your last exam at the end of May.",
+          "You are going to help in your family’s shop.",
+          "You will return at the beginning of August."
+        ]
+      },
+      {
+        "text": "Ask whether your classmate may rent the room while you are away",
+        "clues": [
+          "He needs a room for exactly June and July.",
+          "He could pay the rent directly to her.",
+          "Ask whether he would need to sign an agreement."
+        ]
+      },
+      {
+        "text": "Tell her why your classmate would be a responsible tenant",
+        "clues": [
+          "He is quiet and has a summer job near the university.",
+          "He has rented a room before and always paid on time.",
+          "Offer to introduce him to her in person."
+        ]
+      }
+    ]
+  },
+  {
+    "number": 16,
+    "level": "semi-formal",
+    "title": "Bicycle Storage",
+    "to": "Ms. Tran",
+    "subject": "A place for bicycles",
+    "recipient": "the building manager, Ms. Tran",
+    "situation": "Many residents of your building ride bicycles, but there is no safe place to keep them. People leave them in the hallway, which makes it hard to walk through. You have noticed a large storage room on the first floor that nobody seems to use.",
+    "tasks": [
+      {
+        "text": "Describe the current situation in the hallway",
+        "clues": [
+          "There are often five or six bicycles near the entrance.",
+          "Older residents and parents with strollers have trouble passing.",
+          "It could be dangerous if people had to leave quickly."
+        ]
+      },
+      {
+        "text": "Suggest how the storage room could be used",
+        "clues": [
+          "Put simple bicycle racks along the walls.",
+          "Give a key only to residents who own bicycles.",
+          "Charge a small monthly fee to pay for the racks."
+        ]
+      },
+      {
+        "text": "Offer to help with the change",
+        "clues": [
+          "Ask your neighbors how many spaces are needed.",
+          "Help clean out the room on a weekend.",
+          "Make a sign or a list of rules for the room."
+        ]
+      }
+    ]
+  },
+  {
+    "number": 17,
+    "level": "semi-formal",
+    "title": "Thanking a Neighbor",
+    "to": "Mr. Hughes",
+    "subject": "Thank you for your help",
+    "recipient": "Mr. Hughes",
+    "situation": "While you were traveling for ten days, your neighbor Mr. Hughes watered your plants and collected your mail. When you came home, everything was in perfect order. You are going away again next month, but this time for only three days.",
+    "tasks": [
+      {
+        "text": "Thank him and say how his help made a difference",
+        "clues": [
+          "Your plants look healthier than before you left.",
+          "An important letter was safe on your table.",
+          "You could enjoy the trip without worrying about your home."
+        ]
+      },
+      {
+        "text": "Tell him something interesting about your trip",
+        "clues": [
+          "You saw whales from a small boat.",
+          "You got lost and found a wonderful local restaurant.",
+          "You met a family who invited you to dinner."
+        ]
+      },
+      {
+        "text": "Ask politely whether he could help again, and offer something in return",
+        "clues": [
+          "You will be away for only three days next month.",
+          "This time he would only need to collect the mail.",
+          "Offer to walk his dog or carry his groceries."
+        ]
+      }
+    ]
+  },
+  {
+    "number": 18,
+    "level": "semi-formal",
+    "title": "New Computer System",
+    "to": "Mrs. Delacroix",
+    "subject": "Training on the new system",
+    "recipient": "your manager, Mrs. Delacroix",
+    "situation": "You work part-time at a bookstore that started using a new computer system this month. The staff had only one short training session, and many employees still make mistakes when customers return books. You have become comfortable with the system because you practiced on your own.",
+    "tasks": [
+      {
+        "text": "Mention an advantage of the new system",
+        "clues": [
+          "You can check in seconds whether a book is in stock.",
+          "Ordering a book for a customer takes fewer steps.",
+          "The daily sales report is made automatically."
+        ]
+      },
+      {
+        "text": "Describe the difficulty that employees are having",
+        "clues": [
+          "Employees press the wrong button when a book is returned.",
+          "Customers have to wait in line while someone asks for help.",
+          "One short session was not enough to practice returns."
+        ]
+      },
+      {
+        "text": "Propose a way to give the staff more training",
+        "clues": [
+          "Hold a thirty-minute practice session before the store opens.",
+          "Put a one-page guide next to each computer.",
+          "Offer to help new employees during quiet hours."
+        ]
+      }
+    ]
+  },
+  {
+    "number": 19,
+    "level": "semi-formal",
+    "title": "News for a Former Teacher",
+    "to": "Mr. Bennett",
+    "subject": "News from a former student",
+    "recipient": "Mr. Bennett",
+    "situation": "Mr. Bennett taught you science in high school and always encouraged you to ask questions. You have now decided to study biology at university, mainly because of his classes. You would also like to visit your old school during the next vacation.",
+    "tasks": [
+      {
+        "text": "Tell him what you have decided to study",
+        "clues": [
+          "You have chosen biology as your major.",
+          "You are especially interested in ocean animals.",
+          "You hope to work in a research laboratory one day."
+        ]
+      },
+      {
+        "text": "Describe how his classes influenced you",
+        "clues": [
+          "The experiments made science feel exciting.",
+          "He never made you feel that a question was silly.",
+          "The field trip to the river first got you interested in living things."
+        ]
+      },
+      {
+        "text": "Ask whether you could visit him and suggest a time",
+        "clues": [
+          "Your vacation begins in the second week of December.",
+          "You could come after classes, around three o’clock.",
+          "You would be glad to talk to his students about university."
+        ]
+      }
+    ]
+  },
+  {
+    "number": 20,
+    "level": "semi-formal",
+    "title": "Piano Lessons",
+    "to": "Mrs. Keller",
+    "subject": "Changing my lesson time",
+    "recipient": "Mrs. Keller",
+    "situation": "You have taken piano lessons from Mrs. Keller every Wednesday afternoon for two years. Your school has just moved your basketball practice to the same time. You want to continue your lessons, but you also feel that you need more help before a recital in the spring.",
+    "tasks": [
+      {
+        "text": "Explain why you can no longer come on Wednesday afternoons",
+        "clues": [
+          "Basketball practice has moved to Wednesdays at four o’clock.",
+          "The coach expects every player to attend.",
+          "The change starts next week."
+        ]
+      },
+      {
+        "text": "Propose a new day and time for your lessons",
+        "clues": [
+          "You are free on Tuesdays and Fridays after five o’clock.",
+          "Saturday mornings would also be possible.",
+          "Ask which of these times suits her best."
+        ]
+      },
+      {
+        "text": "Tell her what you would like to work on before the recital",
+        "clues": [
+          "You still play the fast section unevenly.",
+          "You want to memorize the whole piece.",
+          "You get nervous and would like to practice in front of people."
+        ]
+      }
+    ]
+  },
+  {
+    "number": 21,
+    "level": "formal",
+    "title": "Field Trip Conflict",
+    "to": "Dr. Alvarez",
+    "subject": "Friday’s field trip",
+    "recipient": "your professor, Dr. Alvarez",
+    "situation": "Your environmental science class is visiting a wetland reserve next Friday, and the visit counts toward your grade. You have just realized that you have an appointment that morning that you cannot move. You still want to learn the material and earn the credit.",
+    "tasks": [
+      {
+        "text": "Explain why you cannot join the trip",
+        "clues": [
+          "You have a medical appointment that was made two months ago.",
+          "The next available date is several weeks away.",
+          "You tried to change it but were not able to."
+        ]
+      },
+      {
+        "text": "Say why the topic of the trip interests you",
+        "clues": [
+          "You are considering a career in conservation.",
+          "The lecture on how wetlands prevent flooding was fascinating.",
+          "You grew up near a lake that has become polluted."
+        ]
+      },
+      {
+        "text": "Suggest another way you could complete the work",
+        "clues": [
+          "Visit the reserve on your own over the weekend.",
+          "Write a short report on wetland animals.",
+          "Study a classmate’s notes and give a brief presentation."
+        ]
+      }
+    ]
+  },
+  {
+    "number": 22,
+    "level": "formal",
+    "title": "A Score That Looks Wrong",
+    "to": "Dr. Whitfield",
+    "subject": "Question about my midterm score",
+    "recipient": "your professor, Dr. Whitfield",
+    "situation": "Your history professor returned the midterm exams yesterday. When you added up the points on each page, the total was eight points higher than the score written on the front. You want to have this checked without sounding rude.",
+    "tasks": [
+      {
+        "text": "Describe what you noticed about your exam score",
+        "clues": [
+          "The points on the pages add up to 86, but the front says 78.",
+          "You added the points twice to be sure.",
+          "The points on the last page may not have been included."
+        ]
+      },
+      {
+        "text": "Ask the professor to review the exam",
+        "clues": [
+          "Ask politely whether there was a mistake in the addition.",
+          "Say that you may have misunderstood how the points were counted.",
+          "Avoid blaming: “I may be mistaken, but…”"
+        ]
+      },
+      {
+        "text": "Suggest a convenient way to show the exam to the professor",
+        "clues": [
+          "Bring the exam to office hours on Thursday.",
+          "Send scanned copies of the pages by email.",
+          "Stay for a few minutes after the next class."
+        ]
+      }
+    ]
+  },
+  {
+    "number": 23,
+    "level": "formal",
+    "title": "Changing a Paper Topic",
+    "to": "Dr. Osei",
+    "subject": "Request to change my paper topic",
+    "recipient": "your professor, Dr. Osei",
+    "situation": "Three weeks ago, your sociology professor approved your research paper topic. Since then, you have found very few useful sources on it. While searching, you discovered a related topic that has much more information available. The paper is due in one month.",
+    "tasks": [
+      {
+        "text": "Explain the problem with your current topic",
+        "clues": [
+          "You found only two articles, and both are very old.",
+          "You searched the library database and asked a librarian.",
+          "The topic is too narrow for a ten-page paper."
+        ]
+      },
+      {
+        "text": "Describe the new topic you would like to write about",
+        "clues": [
+          "How social media affects friendships among teenagers.",
+          "It is closely related to the first topic.",
+          "You have already found eight recent studies."
+        ]
+      },
+      {
+        "text": "Ask for permission to change and for any advice",
+        "clues": [
+          "Would it be possible to change the topic at this stage?",
+          "Offer to submit a new outline by the end of the week.",
+          "Ask whether the professor can recommend an important author or book."
+        ]
+      }
+    ]
+  },
+  {
+    "number": 24,
+    "level": "formal",
+    "title": "Research Assistant Position",
+    "to": "Dr. Lindqvist",
+    "subject": "Student assistant position",
+    "recipient": "Dr. Lindqvist",
+    "situation": "You saw a notice that a psychology professor is looking for a student assistant to help with a study on memory. You took her introductory course last year and enjoyed it. The notice does not mention the weekly hours or the exact duties.",
+    "tasks": [
+      {
+        "text": "Explain why you are interested in the position",
+        "clues": [
+          "Her introductory course made you curious about memory.",
+          "You hope to continue to graduate school in psychology.",
+          "You would like to see how a real study is carried out."
+        ]
+      },
+      {
+        "text": "Describe a skill or experience that would make you a good assistant",
+        "clues": [
+          "You have used spreadsheets to organize survey data.",
+          "You worked at a front desk and are comfortable talking to strangers.",
+          "You are careful with details and private information."
+        ]
+      },
+      {
+        "text": "Ask for details that are missing from the notice",
+        "clues": [
+          "How many hours a week would you be expected to work?",
+          "Would the duties include meeting the participants?",
+          "When does the position begin, and how long will it last?"
+        ]
+      }
+    ]
+  },
+  {
+    "number": 25,
+    "level": "formal",
+    "title": "Dining Hall Menu",
+    "to": "Mr. Baptiste",
+    "subject": "Feedback on the new menu",
+    "recipient": "the dining services manager, Mr. Baptiste",
+    "situation": "The main dining hall on your campus recently introduced a new menu. You like some of the changes, but there are now very few choices for students who do not eat meat. Several of your friends have started eating off campus because of this.",
+    "tasks": [
+      {
+        "text": "Tell him what you like about the new menu",
+        "clues": [
+          "The soups and fresh bread are excellent.",
+          "There is more fruit at breakfast.",
+          "The menu now changes every week."
+        ]
+      },
+      {
+        "text": "Explain the problem that some students are having",
+        "clues": [
+          "The only choice without meat is often a plain salad.",
+          "Friends pay for a meal plan but buy food elsewhere.",
+          "Labels do not show which dishes contain meat."
+        ]
+      },
+      {
+        "text": "Recommend one or two changes",
+        "clues": [
+          "Offer at least two hot dishes without meat every day.",
+          "Mark dishes clearly with a simple symbol.",
+          "Ask students for recipe ideas in a short survey."
+        ]
+      }
+    ]
+  },
+  {
+    "number": 26,
+    "level": "formal",
+    "title": "Shuttle Bus Schedule",
+    "to": "Ms. Farouk",
+    "subject": "Evening shuttle schedule",
+    "recipient": "the transportation coordinator, Ms. Farouk",
+    "situation": "You live in an apartment two miles from campus and take the free university shuttle every day. This month, the last evening shuttle was moved from 10:00 to 8:00. Your chemistry lab ends at 8:30 twice a week.",
+    "tasks": [
+      {
+        "text": "Explain how you use the shuttle",
+        "clues": [
+          "You take it to and from campus every weekday.",
+          "You do not own a car, and no city bus stops near your home.",
+          "You have used the 10:00 shuttle since last year."
+        ]
+      },
+      {
+        "text": "Describe how the new schedule affects you",
+        "clues": [
+          "You miss the last shuttle on both lab days.",
+          "You must walk two miles in the dark or pay for a taxi.",
+          "You cannot stay to ask questions or study at the library."
+        ]
+      },
+      {
+        "text": "Propose a solution that could work for students with evening classes",
+        "clues": [
+          "Add one shuttle at 9:00 from Monday to Thursday.",
+          "Use a smaller vehicle for the late trip.",
+          "Let students reserve a seat so that no trip runs empty."
+        ]
+      }
+    ]
+  },
+  {
+    "number": 27,
+    "level": "formal",
+    "title": "Item Left at a Hotel",
+    "to": "Harborview Hotel Front Desk",
+    "subject": "Headphones left in my room",
+    "recipient": "the hotel’s front desk",
+    "situation": "You stayed at the Harborview Hotel for two nights last weekend. After you returned home, you realized that you had left your headphones in your room. They were a gift from your sister, so you would really like to get them back.",
+    "tasks": [
+      {
+        "text": "Give details about your stay",
+        "clues": [
+          "You stayed on Friday and Saturday nights.",
+          "Give your full name and room number.",
+          "You checked out on Sunday at about eleven o’clock."
+        ]
+      },
+      {
+        "text": "Describe the headphones and where they might be",
+        "clues": [
+          "They are black wireless headphones in a gray case.",
+          "Your initials are written inside the case.",
+          "They may be in the drawer next to the bed."
+        ]
+      },
+      {
+        "text": "Ask how the hotel could return them to you",
+        "clues": [
+          "Could they be sent by mail to your home address?",
+          "You are willing to pay for the delivery.",
+          "A friend who lives nearby could pick them up."
+        ]
+      }
+    ]
+  },
+  {
+    "number": 28,
+    "level": "formal",
+    "title": "Charged Twice",
+    "to": "Customer Service",
+    "subject": "Double payment for drawing course",
+    "recipient": "the course company’s customer service team",
+    "situation": "Last week, you signed up for an online drawing course. The first lesson was excellent. However, your bank statement shows that you paid the course fee twice. You used the website’s chat service to report this, but nobody has replied.",
+    "tasks": [
+      {
+        "text": "Say what you liked about the first lesson",
+        "clues": [
+          "The teacher explained each step slowly and clearly.",
+          "You finished your first sketch in one hour.",
+          "The videos can be paused and watched again."
+        ]
+      },
+      {
+        "text": "Explain the payment problem and what you have already done about it",
+        "clues": [
+          "The same fee was charged twice on the same day.",
+          "The payment page stopped, so the system may have repeated the payment.",
+          "You sent a message through the chat service three days ago."
+        ]
+      },
+      {
+        "text": "Request a refund and ask how long it will take",
+        "clues": [
+          "Ask for the second payment to be returned to your account.",
+          "Offer to send a copy of the bank statement.",
+          "How many days does a refund usually take?"
+        ]
+      }
+    ]
+  },
+  {
+    "number": 29,
+    "level": "formal",
+    "title": "Delayed Train",
+    "to": "Ms. Ferrari",
+    "subject": "Complaint about a delayed train",
+    "recipient": "the train company’s passenger services manager, Ms. Ferrari",
+    "situation": "You were traveling by train to a cousin’s graduation ceremony. The train arrived two hours late, and passengers were given almost no information during the delay. As a result, you missed most of the ceremony.",
+    "tasks": [
+      {
+        "text": "Describe what happened during your trip",
+        "clues": [
+          "Give the date, the route, and the departure time.",
+          "The train stopped between two stations for almost two hours.",
+          "There was only one short announcement during the delay."
+        ]
+      },
+      {
+        "text": "Explain how the delay affected your plans",
+        "clues": [
+          "You arrived when the ceremony was almost over.",
+          "You missed the moment your cousin received the diploma.",
+          "You could not tell your family when you would arrive."
+        ]
+      },
+      {
+        "text": "Suggest how the company could treat passengers better during delays",
+        "clues": [
+          "Give an update every fifteen minutes, even if nothing has changed.",
+          "Send text messages with the expected arrival time.",
+          "Offer water and a partial refund after long delays."
+        ]
+      }
+    ]
+  },
+  {
+    "number": 30,
+    "level": "formal",
+    "title": "Neighborhood Park",
+    "to": "Ms. Okafor",
+    "subject": "Plan for the neighborhood park",
+    "recipient": "the city planner, Ms. Okafor",
+    "situation": "There is a small park near your home where children play and older people meet. The city is considering turning it into a parking lot because downtown parking is limited. City officials have invited residents to share their opinions by email.",
+    "tasks": [
+      {
+        "text": "Describe how people in your neighborhood use the park",
+        "clues": [
+          "Children play there every day after school.",
+          "Older residents meet in the morning to walk and talk.",
+          "Families hold birthday picnics there on weekends."
+        ]
+      },
+      {
+        "text": "Give your opinion of the plan and explain your reasons",
+        "clues": [
+          "It is the only green space within walking distance.",
+          "More cars would make the streets noisier and less safe.",
+          "A park is very difficult to replace once it is gone."
+        ]
+      },
+      {
+        "text": "Suggest another way to deal with the parking problem",
+        "clues": [
+          "Build a parking lot outside downtown with a shuttle bus.",
+          "Let the public use office parking lots on evenings and weekends.",
+          "Improve bus service so that fewer people need to drive."
+        ]
+      }
+    ]
+  }
+]

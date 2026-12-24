@@ -1104,3 +1104,37 @@ footer { padding: 35px 5vw; display: flex; justify-content: space-between; gap: 
     display:flow-root !important; max-width:188mm !important; margin-inline:auto !important;
   }
 }
+
+/* Email Questions 1–30 */
+.email-teacher-page.email-question-page .material-title-row > button { display: inline-block; }
+.email-question-address { padding-top: 12px; border-top: 1px solid rgba(255, 255, 255, .35); }
+.email-question-page .email-task-box ul, .email-question-page .email-clue-grid ul { list-style: disc; }
+.email-question-page .email-clue-grid { grid-template-columns: repeat(3, 1fr); }
+.email-question-page .email-clue-grid li { font-size: 14px; line-height: 1.5; }
+.email-question-page .email-question-tone h3 { color: var(--blue-dark); }
+.email-question-tone dl { display: grid; gap: 6px; margin: 12px 0 0; }
+.email-question-tone dl > div { display: grid; grid-template-columns: 110px 1fr; gap: 12px; }
+.email-question-tone dt { font-weight: 800; }
+.email-question-tone dd { margin: 0; }
+@media (max-width: 760px) {
+  .email-question-page .email-clue-grid { grid-template-columns: 1fr; }
+}
+@media print {
+  #studio-print-root .email-question-page .email-clue-grid { grid-template-columns: repeat(3, 1fr); gap: 8px; }
+  #studio-print-root .email-question-page .email-clue-grid section { padding: 10px; border: 1px solid #999; }
+  #studio-print-root .email-question-page .email-clue-grid li { font-size: 13px; line-height: 1.4; color: #111; }
+  #studio-print-root .email-teacher-page.email-question-page { gap: 12px !important; }
+  #studio-print-root .email-teacher-page.email-question-page .material-title-row { margin-bottom: 0; padding-bottom: 10px; }
+  #studio-print-root .email-teacher-page.email-question-page .email-task-box { padding: 10px 16px; }
+  #studio-print-root .email-teacher-page.email-question-page .material-title-row h2 { margin: 4px 0; font-size: 26px; line-height: 1.15; }
+  #studio-print-root .email-teacher-page.email-question-page .email-task-box p,
+  #studio-print-root .email-teacher-page.email-question-page .email-task-box li { margin-top: 5px; margin-bottom: 5px; line-height: 1.4; }
+  #studio-print-root .email-question-page .email-clue-grid h3 { font-size: 14px; line-height: 1.3; }
+  #studio-print-root .email-question-page .email-question-tone { padding: 12px 16px; font-size: 13px; line-height: 1.4; }
+  #studio-print-root .email-question-page .email-question-tone p { margin: 5px 0; font-size: 13px; line-height: 1.4; }
+  #studio-print-root .email-question-page .email-question-tone dl { gap: 3px; margin-top: 6px; }
+  #studio-print-root .email-question-page .email-task-box { color: #111 !important; background: #fff !important; border: 1px solid #555; }
+  #studio-print-root .email-question-page .email-task-box * { color: #111 !important; }
+  #studio-print-root .email-question-page .email-question-address { border-top-color: #555; }
+  #studio-print-root .email-question-page section { break-inside: avoid; }
+}
