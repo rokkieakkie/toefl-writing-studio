@@ -13,8 +13,8 @@ function sheet(id, key) {
     return renderToStaticMarkup(createElement(Material,{initial:String(id),query:""})).split("<article")[1];
   } finally { delete globalThis.window; }
 }
-test("Reading 1–35 have the same five questions on both sheets, with only the key marked",()=>{
-  assert.deepEqual(readings.map(r=>r.id),Array.from({length:35},(_,i)=>i+1));
+test("Reading 1–47 have the same five questions on both sheets, with only the key marked",()=>{
+  assert.deepEqual(readings.map(r=>r.id),Array.from({length:47},(_,i)=>i+1));
   for(const r of readings){
     const student=sheet(r.id,false), key=sheet(r.id,true);
     assert.doesNotMatch(student,/rd-right|rd-why|correct\)/);

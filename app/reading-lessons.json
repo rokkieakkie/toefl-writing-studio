@@ -2282,6 +2282,774 @@
         }
       ],
       "term": "inscription"
+    },
+    {
+      "id": 36,
+      "title": "Imagined Communities",
+      "first": 1,
+      "passage": "Benedict Anderson presented the concept of imagined communities in 1983 to argue that nations are artificial creations of shared belief, not pre-existing entities. He defined a nation as an imagined but sovereign political community. It is imagined because members picture a deep fellowship that binds them into a single “people” despite never meeting most fellow citizens.\n\nAccording to Anderson, the spread of imagined communities relied on media and institutions. Newspapers standardized vernacular print-language and produced a shared sense of time as readers encountered the same reports each morning. Schools, railways, telegraph, and later radio and cinema similarly synchronized life. He also highlighted a state-driven triad of techniques: the census categorized populations and rendered them countable, the map fixed borders and projected territorial unity, and the museum curated artifacts into a continuous national past. Together, these practices made nations conceivable and governable.\n\nIn contemporary contexts, imagined communities continue to shape national identity through digital means. Television broadcasts, social media platforms, and online news create shared experiences and narratives across geographically dispersed populations. At the same time, digital media and the Internet also challenge the traditional notions of borders and sovereignty, gradually transforming how nations are imagined.",
+      "questions": [
+        {
+          "prompt": "Why does Anderson describe nations as “imagined”?",
+          "choices": [
+            "To suggest that nations lack genuine institutional foundations",
+            "To emphasize that members feel unified despite not knowing each other personally",
+            "To argue that national identity stems from common ancestry and ethnicity",
+            "To show that governmental techniques merely uncover pre-existing communities"
+          ],
+          "key": 1,
+          "why": "Most citizens never meet, yet they imagine a fellowship that unites them."
+        },
+        {
+          "prompt": "The word “sovereign” in the passage is closest in meaning to",
+          "choices": [
+            "concrete",
+            "powerful",
+            "traditional",
+            "independent"
+          ],
+          "key": 3,
+          "why": "A sovereign political community governs itself independently."
+        },
+        {
+          "prompt": "What role did newspapers play in creating imagined communities?",
+          "choices": [
+            "They replaced the telegraph as the main tool of information.",
+            "They established a uniform temporal experience for individuals.",
+            "They standardized spoken accents across regions.",
+            "They eliminated the need for regional radio reports."
+          ],
+          "key": 1,
+          "why": "Reading the same reports each morning gave readers a shared sense of time."
+        },
+        {
+          "prompt": "What is suggested about digital media in relation to national identity?",
+          "choices": [
+            "It functions exactly like newspapers did in the nineteenth century.",
+            "It primarily encourages civic participation over cultural belonging.",
+            "It both reinforces and challenges traditional concepts of nationhood.",
+            "It prevents states from using census, maps, and museums effectively."
+          ],
+          "key": 2,
+          "why": "Digital media create shared experiences while challenging traditional borders and sovereignty."
+        },
+        {
+          "prompt": "What is the relationship between paragraphs 2 and 3?",
+          "choices": [
+            "Paragraph 3 examines the limitations of the media techniques discussed in paragraph 2.",
+            "Paragraph 3 applies Anderson’s framework from paragraph 2 to contemporary digital contexts.",
+            "Paragraph 3 provides background information on Anderson’s theory introduced in paragraph 2.",
+            "Paragraph 3 suggests that the techniques in paragraph 2 are now irrelevant due to online platforms."
+          ],
+          "key": 1,
+          "why": "Paragraph 3 applies the discussion of shared experiences to digital media."
+        }
+      ],
+      "term": "sovereign"
+    },
+    {
+      "id": 37,
+      "title": "Soft Power",
+      "first": 6,
+      "passage": "Soft power refers to a country’s ability to influence others through culture, values, and diplomacy rather than military or economic force. Popularized by political scientist Joseph Nye, the concept highlights how attraction can be more effective than coercion. Unlike hard power, which depends on the application of direct pressure, soft power shapes global perceptions subtly.\n\nCulture plays a central role in soft power. Japan has extended its global presence through popular culture, cuisine, and technology, all of which captivate international audiences and enhance its image abroad. Similarly, France exerts soft power through fashion, food, and art, projecting an identity of elegance and creativity. These cultural exports boost tourism and trade while also building goodwill and shaping public opinion, allowing both nations to expand their influence.\n\nStill, soft power has limitations. Cultural initiatives may encounter resistance if viewed as propaganda or threats to local traditions. Furthermore, sustaining soft power requires investment in education, cultural exchange, and diplomacy, which can be resource-intensive. Despite such challenges, soft power remains a vital tool for nations seeking lasting influence, as it encourages mutual respect and voluntary cooperation rather than conflict.",
+      "questions": [
+        {
+          "prompt": "The word “coercion” in the first paragraph is closest in meaning to",
+          "choices": [
+            "concession",
+            "compulsion",
+            "negotiation",
+            "persuasion"
+          ],
+          "key": 1,
+          "why": "Coercion means compelling someone through pressure or force."
+        },
+        {
+          "prompt": "What can be inferred about the effect of soft power?",
+          "choices": [
+            "It guarantees that all nations will adopt a country’s cultural values.",
+            "It makes conventional diplomacy and negotiation unnecessary.",
+            "It redefines global viewpoints of a country in an indirect way.",
+            "It allows nations to shape public opinion in other countries through propaganda."
+          ],
+          "key": 2,
+          "why": "Attraction subtly shapes how people abroad perceive a country."
+        },
+        {
+          "prompt": "Why does the author mention Japan and France?",
+          "choices": [
+            "To demonstrate that cultural exports can serve as tools of influence",
+            "To illustrate how certain nations dominate global cultural markets",
+            "To argue that only technologically advanced nations develop soft power",
+            "To show that cultural attraction is more important than economic force"
+          ],
+          "key": 0,
+          "why": "Both countries build goodwill and influence public opinion through cultural exports."
+        },
+        {
+          "prompt": "What can be concluded about paragraph 3?",
+          "choices": [
+            "It expands on the diplomatic strategies briefly mentioned earlier.",
+            "It highlights the challenges and limitations associated with soft power.",
+            "It elaborates on the cultural exports described earlier in the passage.",
+            "It introduces a new perspective that upholds the value of soft power."
+          ],
+          "key": 1,
+          "why": "The paragraph discusses resistance to cultural initiatives and the resources required."
+        },
+        {
+          "prompt": "Why might sustaining soft power be difficult for some countries?",
+          "choices": [
+            "It clashes with numerous local customs.",
+            "It requires a significant level of investment.",
+            "It depends too heavily on short-term trends.",
+            "It can only succeed when backed by military power."
+          ],
+          "key": 1,
+          "why": "Education, cultural exchange, and diplomacy can require substantial resources."
+        }
+      ],
+      "term": "coercion"
+    },
+    {
+      "id": 38,
+      "title": "Jevons Paradox",
+      "first": 11,
+      "passage": "The Jevons paradox is a counterintuitive phenomenon in economics, where improvements in technological efficiency can actually increase overall resource consumption instead of reducing it. Named after English economist William Stanley Jevons, the paradox was first observed with coal usage in nineteenth-century England. As steam engines became more efficient, coal demand rose because the reduced cost of operating steam engines encouraged greater use.\n\nThis paradox impacts modern resource management and environmental policy. [A] For example, greater fuel efficiency in cars may cause people to drive more, leading to higher total fuel consumption. [B] In agriculture, more efficient irrigation systems can result in greater crop production, ultimately increasing water use. [C] These responses illustrate that efficiency alone may not guarantee conservation. [D] Instead, it can change our behavior in ways that offset initial savings.\n\nAddressing the Jevons paradox requires more than improving technology. Effective policies must pair efficiency gains with regulations or incentives that guide consumption. Without these measures, technological progress may accelerate resource depletion rather than slow it. Successful environmental policy requires recognizing that technological progress alone cannot ensure resource sustainability.",
+      "questions": [
+        {
+          "prompt": "The word “offset” in the passage is closest in meaning to",
+          "choices": [
+            "heighten",
+            "substitute",
+            "counteract",
+            "control"
+          ],
+          "key": 2,
+          "why": "Increased use can counteract the initial savings."
+        },
+        {
+          "prompt": "Why does the author mention steam engines?",
+          "choices": [
+            "To provide an example that contrasts with more recent cases of fuel and water consumption",
+            "To suggest that industrialization helped solve the problem of limited resources",
+            "To introduce the origin of the idea that efficiency can sometimes increase resource use",
+            "To demonstrate that technologies of the past were more environmentally sustainable"
+          ],
+          "key": 2,
+          "why": "The rise in coal demand was the original observation behind the paradox."
+        },
+        {
+          "prompt": "There are four locations [A]–[D] in the passage that indicate where the following sentence could be added.\n\nThis effect is not limited to energy resources.\n\nWhere would the sentence best fit?",
+          "choices": [
+            "Location A",
+            "Location B",
+            "Location C",
+            "Location D"
+          ],
+          "key": 1,
+          "why": "At B, the sentence connects the example of fuel consumption to the example of water use."
+        },
+        {
+          "prompt": "What is the relationship between paragraphs 2 and 3?",
+          "choices": [
+            "Paragraph 3 reinforces the examples given in paragraph 2 by providing additional cases of efficiency backfiring.",
+            "Paragraph 3 describes the characteristics of effective policies to respond to the problem described in paragraph 2.",
+            "Paragraph 3 disputes the claims in paragraph 2 by asserting that technological efficiency reduces resource consumption.",
+            "Paragraph 3 dismisses the concerns raised in paragraph 2 by highlighting technological progress as the solution."
+          ],
+          "key": 1,
+          "why": "Paragraph 3 proposes regulations and incentives to address the problem in paragraph 2."
+        },
+        {
+          "prompt": "What does the passage suggest about the role of technological progress in addressing the Jevons paradox?",
+          "choices": [
+            "It usually reduces overall consumption without government involvement.",
+            "It is sufficient on its own to prevent resource depletion.",
+            "It must be combined with measures to achieve resource sustainability.",
+            "It should be replaced with strict regulatory approaches to be effective."
+          ],
+          "key": 2,
+          "why": "Efficiency gains must be paired with measures that guide consumption."
+        }
+      ],
+      "term": "offset"
+    },
+    {
+      "id": 39,
+      "title": "Megalithic Monuments",
+      "first": 16,
+      "passage": "In many regions of the world, colossal stones were raised and positioned thousands of years ago by early societies, leaving behind monuments that stand as evidence of their engineering capabilities and collaboration efforts. These giant structures, known as megalithic monuments, vary in size, shape, and form. For example, some feature circular arrangements like Stonehenge, while others are rectangular like the temples of Malta.\n\nResearchers have proposed many purposes for megalithic monuments. Some theories suggest they were used for burial rituals. Others believe these monuments played a role in religious ceremonies. There is also a theory based on their location and position that certain monuments were carefully aligned with solar or lunar cycles. They may have served as early astronomical observatories for tracking seasonal changes and celestial events.\n\nTo compensate for the lack of modern machinery and tools, building these monuments required advanced knowledge of geology, physics, and mathematics. Studies of the Dolmen de Menga in Spain reveal the sophisticated engineering techniques used to design sledges and counterweight systems to transport stones weighing up to 150 tons from a quarry 850 meters away. These massive stones were then positioned with such precision that the structure has remained standing for nearly six thousand years.",
+      "questions": [
+        {
+          "prompt": "The word “celestial” in the passage is closest in meaning to",
+          "choices": [
+            "ancient",
+            "stellar",
+            "cultural",
+            "visible"
+          ],
+          "key": 1,
+          "why": "Celestial events are astronomical events in the sky."
+        },
+        {
+          "prompt": "What can be inferred about the societies that built megalithic monuments?",
+          "choices": [
+            "They operated formal administrative systems to allocate labor and resources.",
+            "They had established systems for large-scale cooperation.",
+            "They were inspired to create monuments for similar purposes.",
+            "They established trade alliances to secure stones from distant regions."
+          ],
+          "key": 1,
+          "why": "Moving and placing colossal stones required coordinated work on a large scale."
+        },
+        {
+          "prompt": "Why does the author mention Stonehenge and the temples of Malta?",
+          "choices": [
+            "To illustrate the structural diversity of megalithic monuments",
+            "To provide examples demonstrating sophisticated engineering techniques",
+            "To claim that ritual purposes outweighed engineering needs at many monuments",
+            "To propose that the differences in shape imply different purposes"
+          ],
+          "key": 0,
+          "why": "The author contrasts circular and rectangular structures."
+        },
+        {
+          "prompt": "Which of the following is NOT mentioned in the passage as a possible purpose of megalithic monuments?",
+          "choices": [
+            "Sites for burial rituals",
+            "Places for astronomical observation",
+            "Symbols of land ownership",
+            "Locations for religious ceremonies"
+          ],
+          "key": 2,
+          "why": "The second paragraph mentions burial, astronomy, and religious ceremonies but omits land ownership."
+        },
+        {
+          "prompt": "What does the passage indicate about the Dolmen de Menga?",
+          "choices": [
+            "It was built near its quarry to facilitate the transport of stones.",
+            "It was carefully positioned in alignment with celestial cycles.",
+            "Its study is based on the remaining ruins since the structure is not intact.",
+            "Its construction involved advanced tools for hauling and balancing massive stones."
+          ],
+          "key": 3,
+          "why": "The builders used sledges and counterweight systems to transport massive stones."
+        }
+      ],
+      "term": "celestial"
+    },
+    {
+      "id": 40,
+      "title": "Keystone Species",
+      "first": 1,
+      "passage": "Keystone species are organisms that have an impact on their ecosystem far greater than their numbers suggest. Ecologist Robert Paine developed this concept while studying starfish, the top predator in a tide pool ecosystem. He removed starfish from an ecosystem that had 14 other organisms. After three years, he observed that half the other species had died off. After 10 years, mussels, typically consumed by starfish, completely dominated the environment.\n\nKeystone species can also play other roles in an ecosystem besides that of a predator. Beavers, for example, are habitat builders. Their dams support the healthy growth of wetlands teeming with life by limiting flooding, protecting against drought, and maintaining high water quality. Honeybees and other pollinating insects and birds play vital roles in the environment as well, helping to reproduce 80 percent of the world’s plants, which serve as a key food source for countless herbivore species.\n\nProtecting keystone species is a priority due to their large environmental impact. Efforts in Argentina demonstrate how they can be successfully preserved. Jaguars, which control prey populations that would otherwise overconsume vegetation, have been safeguarded in large national parks. A breeding program has stabilized their populations, which will help restore ecological balance.",
+      "questions": [
+        {
+          "prompt": "The word “stabilized” in the passage is closest in meaning to",
+          "choices": [
+            "affected",
+            "secured",
+            "analyzed",
+            "ignored"
+          ],
+          "key": 1,
+          "why": "The breeding program made the jaguar population more secure."
+        },
+        {
+          "prompt": "What can be inferred about starfish?",
+          "choices": [
+            "Its numbers eventually dropped after three years.",
+            "Its absence reduced the survivability of other species.",
+            "It competed with mussels for the same food source.",
+            "It was killed off by the environment’s top predator."
+          ],
+          "key": 1,
+          "why": "Half the other species died off within three years of the removal of starfish."
+        },
+        {
+          "prompt": "Which of the following is NOT mentioned as a way that beavers support wetland ecosystems?",
+          "choices": [
+            "Keeping flooding in check",
+            "Preventing droughts",
+            "Sustaining high water quality",
+            "Providing habitats to herbivores"
+          ],
+          "key": 3,
+          "why": "The passage lists flood control, drought protection, and water quality. It mentions herbivores in connection with pollination."
+        },
+        {
+          "prompt": "According to the second paragraph, what vital role do some birds play in the environment?",
+          "choices": [
+            "They consume harmful insects.",
+            "Their nests protect other species.",
+            "They support plant reproduction.",
+            "Their presence indicates food sources."
+          ],
+          "key": 2,
+          "why": "Pollinating birds help plants reproduce."
+        },
+        {
+          "prompt": "What is the purpose of the third paragraph?",
+          "choices": [
+            "To illustrate the importance of certain prey populations",
+            "To show a successful case of protecting a keystone species",
+            "To describe an ecological issue found throughout Argentina",
+            "To celebrate the growth of keystone vegetation in national parks"
+          ],
+          "key": 1,
+          "why": "Argentina’s breeding program stabilized jaguar populations, illustrating successful conservation."
+        }
+      ],
+      "term": "stabilized"
+    },
+    {
+      "id": 41,
+      "title": "The Effects of Temperature on Sex Determination",
+      "first": 6,
+      "passage": "In many reptiles, sex is determined not by genetics but by incubation temperature, in a process known as temperature-dependent sex determination. This mechanism involves a key enzyme, aromatase, that controls the balance of sex hormones. The enzyme’s function is highly temperature-sensitive; specific temperatures during a critical developmental period can activate or suppress it. This directs the embryo’s development toward male or female pathways, ultimately influencing sex ratios within the population. For example, in some turtle populations, warmer nest sites result in more female hatchlings.\n\nRecent research on climate change shows that it may impact temperature-sensitive species. Elevated temperatures can lead to a disproportionate increase in females or males. As a result, many population groups could experience a decrease in their breeding activity. Researchers are testing intervention methods to address these issues. Techniques such as setting up sun shades above nests and relocating eggs to cooler areas are now being explored to prevent extreme sex imbalances. They are also carefully tracking the temperatures of eggs in the wild. Managing the influence of temperature on sex determination will be essential for the long-term survival of affected species.",
+      "questions": [
+        {
+          "prompt": "The word “ultimately” in the passage is closest in meaning to",
+          "choices": [
+            "immediately",
+            "initially",
+            "finally",
+            "directly"
+          ],
+          "key": 2,
+          "why": "The change in sex ratios is the final result of the developmental process."
+        },
+        {
+          "prompt": "What is indicated about aromatase?",
+          "choices": [
+            "Its function is modulated by thermal exposure during a key phase of development.",
+            "It steers development toward the male pathway as temperatures decrease.",
+            "Its activity is suppressed when the incubation temperature is lowered.",
+            "It is a secondary factor in the sex determination of reptiles."
+          ],
+          "key": 0,
+          "why": "Specific temperatures can activate or suppress aromatase during a critical developmental period."
+        },
+        {
+          "prompt": "What is an outcome of rising temperatures for some turtle populations?",
+          "choices": [
+            "An extension of the developmental period",
+            "A decrease in the hatching success rate",
+            "An increase in female offspring",
+            "A longer lifespan for newborn turtles"
+          ],
+          "key": 2,
+          "why": "Warmer nests produce more female hatchlings in some turtle populations."
+        },
+        {
+          "prompt": "What can be inferred about climate change?",
+          "choices": [
+            "It will favor only male offspring.",
+            "It decreases the production of aromatase.",
+            "It halts the breeding activity of reptile populations.",
+            "It has the potential to skew the sex ratios of reptiles."
+          ],
+          "key": 3,
+          "why": "Higher temperatures may cause a disproportionate increase in either sex."
+        },
+        {
+          "prompt": "Which of the following is NOT mentioned as a method for helping temperature-sensitive species?",
+          "choices": [
+            "Installing shades to block sunlight",
+            "Relocating eggs to less heated environments",
+            "Placing lights around egg sites",
+            "Tracking the thermal conditions of eggs"
+          ],
+          "key": 2,
+          "why": "Researchers shade nests, relocate eggs, and monitor temperatures. Lighting is never mentioned."
+        }
+      ],
+      "term": "ultimately"
+    },
+    {
+      "id": 42,
+      "title": "Hormonal Control",
+      "first": 11,
+      "passage": "Hormonal control is an essential mechanism in the human body that helps regulate many fundamental processes. Hormones are chemical messengers produced by special glands and released into the bloodstream. They travel to different organs and tissues, carrying signals that initiate or suspend specific activities. For instance, erythropoietin, released by the kidneys, stimulates the production of red blood cells.\n\nHormonal regulation works through intercellular signaling. Every hormone seeks out target cells that possess complementary receptors. The binding of a hormone to its receptor initiates responses like promoting development, generating energy, or regulating the concentration of body fluids. This entire mechanism relies heavily on regulatory feedback. If the body detects an excess or deficiency of a particular substance, the secretion of hormones shifts to reestablish homeostasis. For instance, hormones from the thyroid gland manage the body’s metabolic rate. When these levels become too elevated, signals inhibit further release; if they drop, output is boosted.\n\nHormonal control allows the body to adapt to changes in the environment and maintain steady internal conditions. This system permits the body to coordinate activities like growth, energy use, stress response, and repair. The precise action of hormones is vital for keeping all body systems in harmony and preventing disorders from developing.",
+      "questions": [
+        {
+          "prompt": "The word “suspend” in the first paragraph is closest in meaning to",
+          "choices": [
+            "monitor",
+            "avoid",
+            "stop",
+            "preserve"
+          ],
+          "key": 2,
+          "why": "Hormone signals can initiate or stop particular activities."
+        },
+        {
+          "prompt": "What is the main function of erythropoietin?",
+          "choices": [
+            "It stimulates muscle growth during physical activity.",
+            "It regulates feedback loops for body fluid balance.",
+            "It triggers the production of red blood cells.",
+            "It removes dead blood cells from the organs."
+          ],
+          "key": 2,
+          "why": "Erythropoietin stimulates red blood cell production."
+        },
+        {
+          "prompt": "What can be inferred about target cells?",
+          "choices": [
+            "They bind with a matching hormone to start specific activities.",
+            "They are able to produce any hormone needed by the body.",
+            "They become inactive when exposed to hormones.",
+            "They detect whether the amount of a substance is too much or too little."
+          ],
+          "key": 0,
+          "why": "Hormones bind to complementary receptors on target cells and initiate responses."
+        },
+        {
+          "prompt": "What is indicated in the passage about regulatory feedback?",
+          "choices": [
+            "It eliminates the need for special hormone glands.",
+            "It adjusts hormone production to restore balance.",
+            "It ensures that hormones only function temporarily.",
+            "It prevents hormones from entering the bloodstream."
+          ],
+          "key": 1,
+          "why": "Hormone secretion changes to restore homeostasis when a substance is excessive or deficient."
+        },
+        {
+          "prompt": "Why does the author mention the thyroid gland?",
+          "choices": [
+            "To introduce a gland involved in bone and muscle growth",
+            "To show how hormones are selectively targeted by metabolism",
+            "To illustrate a disorder caused by a hormone imbalance",
+            "To give an example of how a feedback mechanism operates"
+          ],
+          "key": 3,
+          "why": "Thyroid hormone release is inhibited or increased in response to changing levels."
+        }
+      ],
+      "term": "suspend"
+    },
+    {
+      "id": 43,
+      "title": "Bird Territory",
+      "first": 16,
+      "passage": "Birds establish territories to protect indispensable resources such as food and nesting sites. These territories are chosen and actively defended, especially during breeding season. Birds often establish territorial boundaries by singing or making visual displays. For instance, robins sing to warn off rivals, while red-winged blackbirds show their colorful wing patches to signal ownership.\n\nTerritory size differs depending on the type of bird. Hawks defend large areas due to their wide hunting range, while wrens and sparrows keep only a small zone around their nest. Some tropical hummingbirds defend flowering plants individually. Colonial birds, such as gulls, may only protect a tiny spot in crowded nesting sites.\n\nBirds sometimes engage in physical conflicts to maintain their territorial boundaries. Common terns fiercely protect nesting areas in colonies, conducting coordinated aerial attacks to repel intruders. Similarly, northern mockingbirds engage in aerial attacks to defend their territories.\n\nSome birds vary their territorial strategies to account for changes in resource availability. In coastal areas, oystercatchers aggressively chase intruders from feeding grounds at low tide. However, once the tide rises, these conflicts quickly diminish as the feeding area becomes submerged and food disappears.",
+      "questions": [
+        {
+          "prompt": "The word “indispensable” in the first sentence is closest in meaning to",
+          "choices": [
+            "accessible",
+            "important",
+            "unusual",
+            "abundant"
+          ],
+          "key": 1,
+          "why": "Food and nesting sites are essential resources, so important is the closest option."
+        },
+        {
+          "prompt": "How do robins typically mark their territorial boundaries?",
+          "choices": [
+            "By building larger nests",
+            "By chasing other robins away",
+            "By producing songs",
+            "By gathering in large flocks"
+          ],
+          "key": 2,
+          "why": "Robins sing to warn off rivals."
+        },
+        {
+          "prompt": "Why does the author mention wrens and sparrows?",
+          "choices": [
+            "To suggest that both types of birds share the same nesting areas",
+            "To explain why some birds do not establish territorial boundaries",
+            "To provide a contrast with a bird that maintains a large territory",
+            "To show how different types of birds defend their territories"
+          ],
+          "key": 2,
+          "why": "Wrens and sparrows defend small zones, whereas hawks defend large areas."
+        },
+        {
+          "prompt": "What does the passage indicate about gulls?",
+          "choices": [
+            "They only protect a small area near their nest.",
+            "They select isolated locations for breeding.",
+            "They engage in aerial attacks to defend their territories.",
+            "They rely on solitary nesting to prevent competition."
+          ],
+          "key": 0,
+          "why": "Gulls may protect only a tiny spot in crowded nesting areas."
+        },
+        {
+          "prompt": "How does the behavior of oystercatchers change once the tide rises?",
+          "choices": [
+            "They cooperate with other bird species.",
+            "They focus primarily on locating food.",
+            "They are more likely to defend nesting sites.",
+            "They are less prone to engage in conflict."
+          ],
+          "key": 3,
+          "why": "Conflicts diminish when rising water covers the feeding ground."
+        }
+      ],
+      "term": "indispensable"
+    },
+    {
+      "id": 44,
+      "title": "The History of Seismology",
+      "first": 1,
+      "passage": "It was not until the nineteenth century that systematic efforts to scientifically understand and predict earthquakes were made. Researchers began documenting seismic activity and patterns in affected regions. Measurements of ground motion were taken using rudimentary instruments like pendulums.\n\nBy the late 1800s, seismology began to emerge as a formal scientific discipline. Early pioneers, such as John Milne, conducted studies of tremors and their propagation. Milne, often credited as a founder of modern seismology, helped develop the horizontal pendulum seismograph in the 1880s, which allowed for the continuous recording of ground movement. This enabled scientists to monitor earthquakes with increased accuracy. The continuous recording of seismic activity facilitated the identification of trends, laying the foundation for the development of predictive models in later decades.\n\nAdvancements in the twentieth and twenty-first centuries revolutionized the field. Scientists incorporated data from dense seismic networks, satellites, and sophisticated computer models to analyze fault stress and ground deformation. Recent technologies, such as real-time data sharing systems and AI-based algorithms, further enhance seismologists’ capabilities. These tools make it possible to assess regional risks and issue timely warnings to residents. Nevertheless, making a precise prediction of the exact timing and location of an earthquake remains impossible.",
+      "questions": [
+        {
+          "prompt": "What can be inferred about earthquake studies before the nineteenth century?",
+          "choices": [
+            "They focused on comparing earthquake effects across different regions.",
+            "They served as the foundation for the modern field of seismology.",
+            "They enabled people to predict earthquakes accurately.",
+            "They were not based on a formal scientific discipline."
+          ],
+          "key": 3,
+          "why": "Systematic investigation began in the nineteenth century, and seismology became a formal discipline late in that century."
+        },
+        {
+          "prompt": "The word “systematic” in the first paragraph is closest in meaning to",
+          "choices": [
+            "controversial",
+            "organized",
+            "academic",
+            "temporary"
+          ],
+          "key": 1,
+          "why": "Documenting patterns and measuring motion show an organized approach."
+        },
+        {
+          "prompt": "Which of the following is NOT mentioned in the passage as an advancement in early seismology?",
+          "choices": [
+            "The continuous recording of seismic activity",
+            "The identification of earthquake trends",
+            "The mapping of fault zones after earthquakes",
+            "The systematic study of tremor propagation"
+          ],
+          "key": 2,
+          "why": "Paragraph 2 mentions continuous recording, trends, and propagation, but does not mention mapping fault zones."
+        },
+        {
+          "prompt": "What is the relationship between paragraphs 2 and 3?",
+          "choices": [
+            "Paragraph 3 provides examples of the techniques mentioned in paragraph 2.",
+            "Paragraph 3 describes more advanced developments in the field introduced in paragraph 2.",
+            "Paragraph 3 challenges the effectiveness of the methods described in paragraph 2.",
+            "Paragraph 3 explains the limitations of the seismological advances discussed in paragraph 2."
+          ],
+          "key": 1,
+          "why": "The account moves from early seismographs to networks, satellites, and computer models."
+        },
+        {
+          "prompt": "What can be inferred about the horizontal pendulum seismograph?",
+          "choices": [
+            "It was employed by seismologists before the nineteenth century.",
+            "It was invented during a period of frequent earthquakes.",
+            "It was influenced by previous earthquake recording techniques.",
+            "It was primarily developed for use in laboratory settings."
+          ],
+          "key": 2,
+          "why": "Researchers already used pendulums to measure ground motion before Milne helped develop the instrument."
+        }
+      ],
+      "term": "systematic"
+    },
+    {
+      "id": 45,
+      "title": "Oceanic Garbage Patches",
+      "first": 6,
+      "passage": "Oceanic garbage patches are vast areas in the world’s oceans where large amounts of floating debris accumulate due to ocean currents. These patches mainly consist of discarded fishing equipment, but also include bottles, bags, and other small plastic items. The most immense is the Great Pacific Garbage Patch, which is located between Hawaii and California.\n\nThese contaminated zones disrupt marine habitats and harm many organisms. Plastic waste in these zones is ingested by fish and marine mammals. This can cause injuries, starvation, and toxic chemical buildup. Some scientists note that garbage patches may also spread invasive species, as floating objects carry organisms across oceans.\n\nAddressing this issue must begin with reducing plastic production, which drives the growth of garbage patches. Governments should implement policies that limit the use of single-use plastics. For cleanup and prevention, technologies like floating barriers can help collect existing debris, while improved recycling systems can prevent plastic from ever reaching the oceans. Ultimately, solving a problem of this global scale requires international cooperation and the collective action of all people.",
+      "questions": [
+        {
+          "prompt": "The word “accumulate” in the passage is closest in meaning to",
+          "choices": [
+            "flow",
+            "transport",
+            "gather",
+            "divide"
+          ],
+          "key": 2,
+          "why": "Currents cause floating debris to gather in large amounts."
+        },
+        {
+          "prompt": "What is one way plastic waste can affect marine animals?",
+          "choices": [
+            "It impedes their ability to consume nutrients essential for survival.",
+            "It forces them to migrate to contaminated areas for new food sources.",
+            "It reduces their ability to detect predators due to visual obstruction.",
+            "It increases their vulnerability to diseases due to constant stress."
+          ],
+          "key": 0,
+          "why": "Animals that swallow plastic may starve."
+        },
+        {
+          "prompt": "All of the following are true about oceanic garbage patches EXCEPT:",
+          "choices": [
+            "They are primarily comprised of commercial fishing gear.",
+            "They contain toxins that can accumulate within marine life.",
+            "They obstruct the natural circulation patterns of seawater.",
+            "They are expanding in size due to unstrained plastic production."
+          ],
+          "key": 2,
+          "why": "Currents gather the debris. The passage never says debris blocks circulation."
+        },
+        {
+          "prompt": "What can be inferred about invasive species?",
+          "choices": [
+            "They are the main victims of marine plastic waste.",
+            "They may use the garbage patches to spread to various regions.",
+            "Their diet consists of food sources from the ocean.",
+            "Their activity is most prominent in the waters near Hawaii."
+          ],
+          "key": 1,
+          "why": "Organisms can travel across oceans on floating objects."
+        },
+        {
+          "prompt": "What is the relationship between paragraphs 2 and 3?",
+          "choices": [
+            "Paragraph 3 discusses the sources of oceanic plastics compared to the risks in paragraph 2.",
+            "Paragraph 3 provides examples of the environmental impacts mentioned in paragraph 2.",
+            "Paragraph 3 explains possible solutions to the problems highlighted in paragraph 2.",
+            "Paragraph 3 outlines climate predictions that relate to the issues in paragraph 2."
+          ],
+          "key": 2,
+          "why": "Paragraph 2 describes harm to marine life. Paragraph 3 proposes prevention and cleanup measures."
+        }
+      ],
+      "term": "accumulate"
+    },
+    {
+      "id": 46,
+      "title": "Arctic Tundra",
+      "first": 11,
+      "passage": "The Arctic tundra is a vast treeless landscape located near the polar circle in North America and Eurasia. This area has persistently frigid temperatures, intense winds, and a surface layer of permafrost—a layer of soil that remains frozen throughout the year. This frozen ground makes it difficult for most plants to grow, resulting in simple vegetation like mosses, lichens, and small shrubs accounting for most plant life.\n\nDespite its harsh conditions, the tundra ecosystem supports a wide variety of animal life. These creatures have a number of physical and behavioral adaptations that enable them to survive. Musk oxen, for example, have dense fur and a thick layer of fat to insulate their bodies against the cold. Other animals, such as caribou and geese, migrate south each fall to spend the winter in areas with milder climates.\n\nThe tundra ecosystem is facing significant environmental challenges. Human activity, including resource extraction and the burning of fossil fuels, directly threatens the region’s fragile biological equilibrium. Furthermore, climate change is causing the permafrost to thaw. This thawing not only alters habitats for plants and animals but also jeopardizes global human health by releasing greenhouse gases and possibly reviving ancient pathogens.",
+      "questions": [
+        {
+          "prompt": "The word “equilibrium” in the passage is closest in meaning to",
+          "choices": [
+            "symmetry",
+            "balance",
+            "conflict",
+            "equality"
+          ],
+          "key": 1,
+          "why": "Human activity threatens the delicate balance of the ecosystem."
+        },
+        {
+          "prompt": "What is one adaptation of a tundra animal mentioned in the passage?",
+          "choices": [
+            "Shedding fur annually",
+            "Storing large amounts of fat",
+            "Migrating to coastal areas",
+            "Limiting movement during winter"
+          ],
+          "key": 1,
+          "why": "Musk oxen have a thick layer of insulating fat."
+        },
+        {
+          "prompt": "All of the following are mentioned as environmental threats to the tundra EXCEPT",
+          "choices": [
+            "Climate change",
+            "Resource extraction",
+            "Coastal erosion",
+            "Energy generation"
+          ],
+          "key": 2,
+          "why": "The passage lists climate change, resource extraction, and fossil fuel burning. It does not mention coastal erosion."
+        },
+        {
+          "prompt": "Why does the author mention ancient pathogens?",
+          "choices": [
+            "To illustrate one of the potential global risks associated with climate change",
+            "To explain how pathogens adapted to the frigid climate of the tundra",
+            "To suggest that climate change is the primary cause of disease outbreaks",
+            "To emphasize that pathogens were a major threat to ancient humans"
+          ],
+          "key": 0,
+          "why": "Thawing permafrost could revive pathogens and endanger human health worldwide."
+        },
+        {
+          "prompt": "What is the relationship between paragraphs 2 and 3?",
+          "choices": [
+            "Paragraph 3 elaborates on the types of vegetation discussed in paragraph 2.",
+            "Paragraph 3 challenges the adaptation strategies explained in paragraph 2.",
+            "Paragraph 3 gives examples of the migratory patterns mentioned in paragraph 2.",
+            "Paragraph 3 presents the dangers faced by the ecosystem described in paragraph 2."
+          ],
+          "key": 3,
+          "why": "Paragraph 2 describes animals surviving in the tundra. Paragraph 3 identifies threats to that ecosystem."
+        }
+      ],
+      "term": "equilibrium"
+    },
+    {
+      "id": 47,
+      "title": "Tunguska Event",
+      "first": 16,
+      "passage": "On June 30, 1908, a cataclysmic explosion that flattened trees over an area of approximately 2,000 square kilometers occurred near the Tunguska River in eastern Russia. Eyewitnesses saw the fireball from a distance of up to 800 kilometers, and seismic waves were detected as far away as Europe. The exact cause of the Tunguska Event is still unknown.\n\nWhile scientists initially assumed an asteroid must have collided with Earth, this theory had one major flaw—no crater was ever discovered. The discrepancy led to many competing hypotheses, with a Russian geologist named Vladimir Epifanov suggesting that the explosion was caused by a gas such as methane, which ignited when it leaked into the air from an underground source.\n\nThe most likely explanation, however, is that the Tunguska Event involved an asteroid or a comet that exploded before it struck our planet. According to this theory, friction from contact with air molecules as the object passed through the atmosphere generated intense heat. When it was just several kilometers above the ground, the buildup of thermal energy triggered the detonation, sending out a massive shockwave that completely devastated the surrounding countryside.",
+      "questions": [
+        {
+          "prompt": "The word “cataclysmic” in the first paragraph is closest in meaning to",
+          "choices": [
+            "notable",
+            "sudden",
+            "violent",
+            "diverse"
+          ],
+          "key": 2,
+          "why": "The explosion flattened trees over approximately 2,000 square kilometers, showing its violent force."
+        },
+        {
+          "prompt": "Why does the author mention Europe?",
+          "choices": [
+            "To emphasize the remoteness of a region",
+            "To identify the discoverer of a phenomenon",
+            "To explain the immense size of a fireball",
+            "To show the significance of an occurrence"
+          ],
+          "key": 3,
+          "why": "The detection of seismic waves as far away as Europe illustrates the magnitude of the event."
+        },
+        {
+          "prompt": "Why was the explanation involving an asteroid collision questioned?",
+          "choices": [
+            "A statement by a local witness was false.",
+            "A piece of physical evidence was absent.",
+            "A scientific experiment was inconclusive.",
+            "A different theory was persuasive."
+          ],
+          "key": 1,
+          "why": "No impact crater was ever found."
+        },
+        {
+          "prompt": "To what did Vladimir Epifanov attribute the Tunguska Event?",
+          "choices": [
+            "The acceleration of a geological process",
+            "The development of an atmospheric anomaly",
+            "The collapse of an underground structure",
+            "The emission of a flammable substance"
+          ],
+          "key": 3,
+          "why": "Epifanov proposed that underground gas such as methane escaped and ignited."
+        },
+        {
+          "prompt": "According to the third paragraph, what was a factor that contributed to the explosion?",
+          "choices": [
+            "An external energy source",
+            "A speed reduction",
+            "A temperature change",
+            "A chemical reaction"
+          ],
+          "key": 2,
+          "why": "Friction generated intense heat, and the buildup of thermal energy triggered the explosion."
+        }
+      ],
+      "term": "cataclysmic"
     }
   ],
   "lessons": [
