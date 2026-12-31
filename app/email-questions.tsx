@@ -3,7 +3,7 @@
 import { useState } from "react";
 import questions from "./email-questions.json";
 
-// Email Questions 1–30: the student page shows the question only; the teacher page adds clues.
+// Email Questions 1–30: the student page shows the question and tone guide; the teacher page adds clues and a model email.
 export const emailQuestions = questions;
 
 export const emailLevelNames: Record<string, string> = {
@@ -69,16 +69,19 @@ export default function EmailQuestionMaterial({ number, onPrint }: { number: num
     <p>Write as much as you can and in complete sentences.</p>
     <p className="email-question-address"><strong>To:</strong> {item.to}<br /><strong>Subject:</strong> {item.subject}</p>
   </section>;
+  const tone = <section className="teacher-email-notes email-question-tone"><h3>{emailLevelNames[item.level]} Tone: {guide.reader}</h3><p>{guide.tone}</p><dl>{guide.expressions.map(([use, words]) => <div key={use}><dt>{use}</dt><dd>{words}</dd></div>)}</dl></section>;
   return <>
     <section className="full-material writing-material email-writing-material email-student-page email-question-page" id="selected-material">
       <div className="material-title-row"><div><span>STUDENT PAGE · TOEFL EMAIL WRITING · {emailLevelNames[item.level].toUpperCase()}</span><h2>{title}</h2></div><div className="material-actions"><button onClick={copyLink}>{copied ? "Link copied!" : "Copy Google Classroom link"}</button><button onClick={() => onPrint("student")}>Print student page</button></div></div>
       {task}
+      {tone}
     </section>
     <section className="full-material writing-material email-writing-material email-teacher-page email-question-page">
-      <div className="material-title-row"><div><span>TEACHER’S PAGE · TOEFL EMAIL WRITING · {emailLevelNames[item.level].toUpperCase()}</span><h2>{title}</h2><p className="material-version">Clues &amp; Useful Expressions</p></div><button onClick={() => onPrint("teacher")}>Print teacher’s page</button></div>
+      <div className="material-title-row"><div><span>TEACHER’S PAGE · TOEFL EMAIL WRITING · {emailLevelNames[item.level].toUpperCase()}</span><h2>{title}</h2><p className="material-version">Clues, Useful Expressions &amp; Model Email</p></div><button onClick={() => onPrint("teacher")}>Print teacher’s page</button></div>
       {task}
       <div className="email-support-grid email-clue-grid">{item.tasks.map((task, index) => <section key={task.text}><h3>Clues {index + 1}: {task.text}</h3><ul>{task.clues.map(clue => <li key={clue}>{clue}</li>)}</ul></section>)}</div>
-      <section className="teacher-email-notes email-question-tone"><h3>{emailLevelNames[item.level]} Tone: {guide.reader}</h3><p>{guide.tone}</p><dl>{guide.expressions.map(([use, words]) => <div key={use}><dt>{use}</dt><dd>{words}</dd></div>)}</dl></section>
+      {tone}
+      <section className="email-question-model"><h3>Model Email</h3><p><strong>To:</strong> {item.to}<br /><strong>Subject:</strong> {item.subject}</p>{item.modelEmail.map(paragraph => <p key={paragraph}>{paragraph}</p>)}</section>
     </section>
   </>;
 }
