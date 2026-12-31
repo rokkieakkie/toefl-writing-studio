@@ -4,6 +4,7 @@ import { useState } from "react";
 import questions from "./email-questions.json";
 
 // Email Questions 1–30: the student page shows the question and tone guide; the teacher page adds clues and a model email.
+// In modelEmail, **…** marks the words that answer the three tasks (shown in bold).
 export const emailQuestions = questions;
 
 export const emailLevelNames: Record<string, string> = {
@@ -81,7 +82,7 @@ export default function EmailQuestionMaterial({ number, onPrint }: { number: num
       {task}
       <div className="email-support-grid email-clue-grid">{item.tasks.map((task, index) => <section key={task.text}><h3>Clues {index + 1}: {task.text}</h3><ul>{task.clues.map(clue => <li key={clue}>{clue}</li>)}</ul></section>)}</div>
       {tone}
-      <section className="email-question-model"><h3>Model Email</h3><p><strong>To:</strong> {item.to}<br /><strong>Subject:</strong> {item.subject}</p>{item.modelEmail.map(paragraph => <p key={paragraph}>{paragraph}</p>)}</section>
+      <section className="email-question-model"><h3>Model Email</h3><p><strong>To:</strong> {item.to}<br /><strong>Subject:</strong> {item.subject}</p>{item.modelEmail.map(paragraph => <p key={paragraph}>{paragraph.split("**").map((part, index) => index % 2 ? <strong key={index}>{part}</strong> : part)}</p>)}</section>
     </section>
   </>;
 }
